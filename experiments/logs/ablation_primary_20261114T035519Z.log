@@ -1,0 +1,49 @@
+2026-11-14 09:25:19,495 | INFO | =================================================================
+2026-11-14 09:25:19,495 | INFO | REVCOM COMPONENT ABLATION EXPERIMENT
+2026-11-14 09:25:19,496 | INFO | =================================================================
+2026-11-14 09:25:19,496 | INFO | Split: primary
+2026-11-14 09:25:19,497 | INFO | Loading split type: primary
+2026-11-14 09:25:19,498 | INFO | Loading source dataset.
+2026-11-14 09:25:49,483 | INFO | Data validation completed successfully.
+2026-11-14 09:25:49,483 | INFO | Corpus rows: 39247
+2026-11-14 09:25:49,483 | INFO | Query rows: 16821
+2026-11-14 09:25:49,483 | INFO | Total rows: 56068
+2026-11-14 09:25:49,483 | INFO | Project/patch groups crossing boundary: 2871
+2026-11-14 09:25:49,515 | INFO | Original corpus rows: 39247
+2026-11-14 09:25:49,516 | INFO | Original query rows: 16821
+2026-11-14 09:25:49,641 | INFO | Sampled corpus: 800
+2026-11-14 09:25:49,641 | INFO | Sampled queries: 20
+2026-11-14 09:25:49,646 | INFO | Building indexes: ansible (100 records)
+2026-11-14 09:25:49,701 | INFO | Building indexes: django (100 records)
+2026-11-14 09:25:49,718 | INFO | Building indexes: elasticsearch (100 records)
+2026-11-14 09:25:49,762 | INFO | Building indexes: kafka (100 records)
+2026-11-14 09:25:49,800 | INFO | Building indexes: keras (100 records)
+2026-11-14 09:25:49,827 | INFO | ------------------------------------------------------------
+2026-11-14 09:25:49,831 | INFO | Running experiment: baseline_structured
+2026-11-14 09:25:53,011 | INFO | Saved 200 predictions: D:\RevCom-Reproduction\results\retrieval\ablation\ablation_primary_baseline_structured_20261114T035519Z.csv
+2026-11-14 09:25:53,011 | INFO | ------------------------------------------------------------
+2026-11-14 09:25:53,011 | INFO | Running experiment: patch_only
+2026-11-14 09:25:56,101 | INFO | Saved 200 predictions: D:\RevCom-Reproduction\results\retrieval\ablation\ablation_primary_patch_only_20261114T035519Z.csv
+2026-11-14 09:25:56,101 | INFO | ------------------------------------------------------------
+2026-11-14 09:25:56,101 | INFO | Running experiment: path_only
+2026-11-14 09:25:58,208 | INFO | Saved 200 predictions: D:\RevCom-Reproduction\results\retrieval\ablation\ablation_primary_path_only_20261114T035519Z.csv
+2026-11-14 09:25:58,209 | INFO | ------------------------------------------------------------
+2026-11-14 09:25:58,210 | INFO | Running experiment: imports_only
+2026-11-14 09:26:00,051 | INFO | Saved 200 predictions: D:\RevCom-Reproduction\results\retrieval\ablation\ablation_primary_imports_only_20261114T035519Z.csv
+2026-11-14 09:26:00,051 | INFO | ------------------------------------------------------------
+2026-11-14 09:26:00,051 | INFO | Running experiment: normalized_structured
+2026-11-14 09:26:02,715 | INFO | Saved 200 predictions: D:\RevCom-Reproduction\results\retrieval\ablation\ablation_primary_normalized_structured_20261114T035519Z.csv
+2026-11-14 09:26:02,877 | INFO | =================================================================
+2026-11-14 09:26:02,878 | INFO | ABLATION SUMMARY
+2026-11-14 09:26:02,878 | INFO | =================================================================
+2026-11-14 09:26:02,878 | INFO | baseline_structured | Top-1 mean patch similarity: 0.1734
+2026-11-14 09:26:02,878 | INFO | patch_only | Top-1 mean patch similarity: 0.1744
+2026-11-14 09:26:02,878 | INFO | path_only | Top-1 mean patch similarity: 0.1621
+2026-11-14 09:26:02,878 | INFO | imports_only | Top-1 mean patch similarity: 0.1290
+2026-11-14 09:26:02,878 | INFO | normalized_structured | Top-1 mean patch similarity: 0.1620
+2026-11-14 09:26:02,878 | INFO | Baseline reproduction check: PASS
+2026-11-14 09:26:02,878 | INFO | Comparison CSV: D:\RevCom-Reproduction\results\retrieval\ablation\ablation_comparison_primary_20261114T035519Z.csv
+2026-11-14 09:26:02,879 | INFO | Report JSON: D:\RevCom-Reproduction\results\retrieval\ablation\ablation_report_primary_20261114T035519Z.json
+2026-11-14 09:26:02,879 | INFO | Log: D:\RevCom-Reproduction\experiments\logs\ablation_primary_20261114T035519Z.log
+2026-11-14 09:26:02,879 | INFO | Elapsed seconds: 43.38
+2026-11-14 09:26:02,879 | INFO | Ablation experiment completed.

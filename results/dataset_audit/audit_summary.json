@@ -1,0 +1,53 @@
+{
+  "audit_timestamp_utc": "2026-10-31T19:23:50.153238+00:00",
+  "input_file": "data\\raw\\dataset.csv",
+  "raw_data_modified": false,
+  "record_count": 56068,
+  "column_names": [
+    "id",
+    "msg",
+    "patch",
+    "oldf",
+    "path",
+    "import_tokens",
+    "project_name",
+    "methods"
+  ],
+  "unique_ids": 56068,
+  "duplicate_id_rows": 0,
+  "unique_patches": 47788,
+  "patches_repeated": 6142,
+  "patches_with_multiple_distinct_comments": 6127,
+  "patches_across_multiple_projects": 0,
+  "patches_across_multiple_paths": 6,
+  "missing_values": {
+    "msg": 0,
+    "patch": 0,
+    "oldf": 0,
+    "path": 0,
+    "import_tokens": 1202,
+    "methods": 27228
+  },
+  "comment_length_characters": {
+    "count": 56068.0,
+    "mean": 153.3010808304202,
+    "std": 197.3270953637399,
+    "min": 6.0,
+    "25%": 55.0,
+    "50%": 101.0,
+    "75%": 183.0,
+    "95%": 436.0,
+    "99%": 889.0,
+    "max": 7282.0
+  },
+  "project_counts": {
+    "ansible": 16608,
+    "django": 13021,
+    "elasticsearch": 9682,
+    "kafka": 9437,
+    "youtube-dl": 4182,
+    "keras": 1729,
+    "spring-boot": 934,
+    "RxJava": 475
+  }
+}

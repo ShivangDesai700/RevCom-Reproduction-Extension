@@ -1,0 +1,7 @@
+2026-11-01 01:11:37,603 | INFO | Split creation completed.
+2026-11-01 01:11:37,604 | INFO | Source rows: 56068
+2026-11-01 01:11:37,604 | INFO | Manifest: D:\RevCom-Reproduction\data\splits\within_project_split_20261031T194137Z.csv
+2026-11-01 01:11:37,604 | INFO | Summary: D:\RevCom-Reproduction\results\split_audit\split_summary_20261031T194137Z.csv
+2026-11-01 01:11:37,605 | INFO | Configuration: D:\RevCom-Reproduction\results\split_audit\split_config_20261031T194137Z.json
+2026-11-01 01:11:37,605 | INFO | Overlap report: D:\RevCom-Reproduction\results\split_audit\split_overlap_check_20261031T194137Z.json
+2026-11-01 01:11:37,605 | INFO | Review the summary before proceeding to retrieval.

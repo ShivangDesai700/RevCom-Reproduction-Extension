@@ -1,0 +1,83 @@
+{
+  "created_at_utc": "2026-11-14T03:58:12.661544+00:00",
+  "experiment": "revcom_component_ablation",
+  "split_type": "secondary",
+  "random_seed": 8,
+  "sampling": {
+    "corpus_sample_per_project": 100,
+    "sampled_corpus_records": 800,
+    "sampled_query_records": 20
+  },
+  "retrieval": {
+    "candidate_pool_size": 10,
+    "top_k": 10,
+    "patch_weight": 0.5,
+    "path_weight": 0.3,
+    "import_weight": 0.2,
+    "project_restricted": true,
+    "reranker": "SequenceMatcher"
+  },
+  "experiments": [
+    {
+      "experiment": "baseline_structured",
+      "prediction_rows": 200,
+      "unique_queries": 20,
+      "unique_candidates": 139,
+      "mean_patch_similarity": 0.07695478040603831,
+      "top1_mean_patch_similarity": 0.16567067973808508,
+      "mean_ranking_score": 777.7212698901898,
+      "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\ablation\\ablation_secondary_baseline_structured_20261114T035714Z.csv"
+    },
+    {
+      "experiment": "patch_only",
+      "prediction_rows": 200,
+      "unique_queries": 20,
+      "unique_candidates": 131,
+      "mean_patch_similarity": 0.07421559805721722,
+      "top1_mean_patch_similarity": 0.15500897600451094,
+      "mean_ranking_score": 1530.5308425377264,
+      "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\ablation\\ablation_secondary_patch_only_20261114T035714Z.csv"
+    },
+    {
+      "experiment": "path_only",
+      "prediction_rows": 200,
+      "unique_queries": 20,
+      "unique_candidates": 139,
+      "mean_patch_similarity": 0.061330974585766966,
+      "top1_mean_patch_similarity": 0.15888793216812047,
+      "mean_ranking_score": 5.530346525415098,
+      "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\ablation\\ablation_secondary_path_only_20261114T035714Z.csv"
+    },
+    {
+      "experiment": "imports_only",
+      "prediction_rows": 200,
+      "unique_queries": 20,
+      "unique_candidates": 146,
+      "mean_patch_similarity": 0.07122599819595196,
+      "top1_mean_patch_similarity": 0.16653437329095713,
+      "mean_ranking_score": 64.31955540296751,
+      "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\ablation\\ablation_secondary_imports_only_20261114T035714Z.csv"
+    },
+    {
+      "experiment": "normalized_structured",
+      "prediction_rows": 200,
+      "unique_queries": 20,
+      "unique_candidates": 145,
+      "mean_patch_similarity": 0.07574021494005403,
+      "top1_mean_patch_similarity": 0.168555747430634,
+      "mean_ranking_score": 0.7002385885003227,
+      "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\ablation\\ablation_secondary_normalized_structured_20261114T035714Z.csv"
+    }
+  ],
+  "baseline_reproduction_check": {
+    "performed": true,
+    "status": "PASS",
+    "same_query_ids": true,
+    "matching_query_rankings": 20,
+    "total_queries": 20,
+    "file": "results\\retrieval\\diagnostic_predictions_secondary_20261113T061203Z.csv"
+  },
+  "elapsed_seconds": 57.696,
+  "status": "PASS",
+  "note": "Ablation is a sampled diagnostic experiment, not a full paper evaluation. Normalized scores are experimental and are not part of the original baseline."
+}

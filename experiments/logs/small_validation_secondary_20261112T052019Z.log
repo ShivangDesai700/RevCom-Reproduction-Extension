@@ -1,0 +1,45 @@
+2026-11-12 10:50:19,353 | INFO | ============================================================
+2026-11-12 10:50:19,353 | INFO | REVCOM SMALL REAL-DATA VALIDATION
+2026-11-12 10:50:19,353 | INFO | ============================================================
+2026-11-12 10:50:19,353 | INFO | Split type: secondary
+2026-11-12 10:50:19,353 | INFO | Loading validated corpus and query splits.
+2026-11-12 10:50:19,353 | INFO | Loading split type: secondary
+2026-11-12 10:50:19,353 | INFO | Loading source dataset.
+2026-11-12 10:50:41,236 | INFO | Data validation completed successfully.
+2026-11-12 10:50:41,236 | INFO | Corpus rows: 39261
+2026-11-12 10:50:41,236 | INFO | Query rows: 16807
+2026-11-12 10:50:41,255 | INFO | Total rows: 56068
+2026-11-12 10:50:41,255 | INFO | Project/patch groups crossing boundary: 0
+2026-11-12 10:50:41,292 | INFO | Original corpus size: 39261
+2026-11-12 10:50:41,292 | INFO | Original query size: 16807
+2026-11-12 10:50:41,292 | INFO | Sampling corpus independently by project.
+2026-11-12 10:50:41,363 | INFO | Sampling query records.
+2026-11-12 10:50:41,395 | INFO | Sampled corpus records: 800
+2026-11-12 10:50:41,395 | INFO | Sampled query records: 20
+2026-11-12 10:50:41,395 | INFO | Corpus projects: ['RxJava', 'ansible', 'django', 'elasticsearch', 'kafka', 'keras', 'spring-boot', 'youtube-dl']
+2026-11-12 10:50:41,395 | INFO | Query projects: ['ansible', 'django', 'elasticsearch', 'kafka', 'keras']
+2026-11-12 10:50:41,395 | INFO | Building project-specific BM25 indexes.
+2026-11-12 10:50:41,395 | INFO | Building index for ansible: 100 records.
+2026-11-12 10:50:41,463 | INFO | Building index for django: 100 records.
+2026-11-12 10:50:41,482 | INFO | Building index for elasticsearch: 100 records.
+2026-11-12 10:50:41,509 | INFO | Building index for kafka: 100 records.
+2026-11-12 10:50:41,544 | INFO | Building index for keras: 100 records.
+2026-11-12 10:50:41,563 | INFO | Project-specific index construction completed in 0.163 seconds.
+2026-11-12 10:50:41,563 | INFO | Starting project-specific retrieval.
+2026-11-12 10:50:42,550 | INFO | Processed 5/20 queries.
+2026-11-12 10:50:44,182 | INFO | Processed 10/20 queries.
+2026-11-12 10:50:44,714 | INFO | Processed 15/20 queries.
+2026-11-12 10:50:45,199 | INFO | Processed 20/20 queries.
+2026-11-12 10:50:45,261 | INFO | Predictions saved: D:\RevCom-Reproduction\results\retrieval\small_validation_predictions_secondary_20261112T052019Z.csv
+2026-11-12 10:50:45,276 | INFO | ============================================================
+2026-11-12 10:50:45,278 | INFO | VALIDATION SUMMARY
+2026-11-12 10:50:45,278 | INFO | ============================================================
+2026-11-12 10:50:45,280 | INFO | Split type: secondary
+2026-11-12 10:50:45,280 | INFO | Expected prediction rows: 200
+2026-11-12 10:50:45,280 | INFO | Actual prediction rows: 200
+2026-11-12 10:50:45,280 | INFO | Same-project retrieval: True
+2026-11-12 10:50:45,280 | INFO | Duplicate query-candidate pairs: 0
+2026-11-12 10:50:45,280 | INFO | Missing recommended comments: 0
+2026-11-12 10:50:45,280 | INFO | Report saved: D:\RevCom-Reproduction\results\retrieval\small_validation_report_secondary_20261112T052019Z.json
+2026-11-12 10:50:45,280 | INFO | Validation status: PASS
+2026-11-12 10:50:45,280 | INFO | All validation checks passed.

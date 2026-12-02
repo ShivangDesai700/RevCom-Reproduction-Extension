@@ -1,0 +1,101 @@
+﻿REVCOM-REPRODUCTION
+[DIR]  configs
+[DIR]  data
+    [DIR]  processed
+    [DIR]  raw
+        [FILE] dataset.csv
+    [DIR]  splits
+        [FILE] global_shuffled_split_20261112T044852Z.csv
+        [FILE] within_project_split_20261031T194137Z.csv
+[DIR]  evaluation
+[DIR]  experiments
+    [DIR]  configs
+    [DIR]  logs
+        [FILE] create_splits.log
+        [FILE] data_loader_20261031T202254Z.log
+        [FILE] data_loader_primary_20261112T050241Z.log
+        [FILE] data_loader_primary_20261112T050927Z.log
+        [FILE] data_loader_secondary_20261112T050438Z.log
+        [FILE] data_loader_secondary_20261112T051122Z.log
+        [FILE] evaluation_primary_20261112T073846Z.log
+        [FILE] evaluation_primary_20261112T074727Z.log
+        [FILE] evaluation_secondary_20261112T075527Z.log
+        [FILE] shuffled_split_20261112T044852Z.log
+        [FILE] small_validation_20261111T061948Z.log
+        [FILE] small_validation_20261112T043624Z.log
+        [FILE] small_validation_primary_20261112T051809Z.log
+        [FILE] small_validation_secondary_20261112T052019Z.log
+[DIR]  notebooks
+[FILE] project_structure.txt
+[DIR]  references
+[DIR]  results
+    [DIR]  dataset_audit
+        [FILE] audit_report.md
+        [FILE] audit_summary.json
+        [FILE] missing_values.csv
+        [FILE] multi_comment_patches.csv
+        [FILE] project_counts.csv
+        [FILE] top_repeated_patches.csv
+    [DIR]  evaluation
+        [DIR]  primary
+            [FILE] evaluation_per_query_20261112T074727Z.csv
+            [FILE] evaluation_report_20261112T074727Z.json
+            [FILE] evaluation_summary_20261112T074727Z.csv
+        [DIR]  secondary
+            [FILE] evaluation_per_query_20261112T075527Z.csv
+            [FILE] evaluation_report_20261112T075527Z.json
+            [FILE] evaluation_summary_20261112T075527Z.csv
+    [DIR]  protocol_analysis
+        [FILE] paper_protocol.md
+    [DIR]  retrieval
+        [FILE] data_loader_report_20261031T202318Z.json
+        [FILE] data_loader_report_primary_20261112T050307Z.json
+        [FILE] data_loader_report_primary_20261112T051002Z.json
+        [FILE] data_loader_report_secondary_20261112T051147Z.json
+        [FILE] small_validation_predictions_20261111T061948Z.csv
+        [FILE] small_validation_predictions_20261112T043624Z.csv
+        [FILE] small_validation_predictions_primary_20261112T051809Z.csv
+        [FILE] small_validation_predictions_secondary_20261112T052019Z.csv
+        [FILE] small_validation_report_20261111T061948Z.json
+        [FILE] small_validation_report_20261112T043624Z.json
+        [FILE] small_validation_report_primary_20261112T051809Z.json
+        [FILE] small_validation_report_secondary_20261112T052019Z.json
+    [DIR]  split_audit
+        [FILE] global_shuffled_config_20261112T044852Z.json
+        [FILE] global_shuffled_overlap_20261112T044852Z.json
+        [FILE] global_shuffled_summary_20261112T044852Z.csv
+        [FILE] global_shuffled_validation_20261112T045450Z.json
+        [FILE] global_shuffled_validation_20261112T045834Z.json
+        [FILE] split_config_20261031T194137Z.json
+        [FILE] split_overlap_check_20261031T194137Z.json
+        [FILE] split_summary_20261031T194137Z.csv
+        [FILE] validated_project_split_summary.csv
+        [FILE] validation_report.json
+[DIR]  src
+    [DIR]  revcom
+        [FILE] analyze_dataset.py
+        [FILE] create_shuffled_splits.py
+        [FILE] create_splits.py
+        [DIR]  evaluation
+            [FILE] __init__.py
+            [FILE] embedding_manager.py
+            [FILE] evaluator.py
+            [FILE] metrics.py
+            [FILE] test_embedding_manager.py
+            [FILE] validate_evaluation.py
+        [FILE] inspect_dataset.py
+        [DIR]  retrieval
+            [FILE] __init__.py
+            [FILE] bm25_ranker.py
+            [FILE] data_loader.py
+            [FILE] reranker.py
+            [FILE] run_small_validation.py
+            [FILE] structured_ranker.py
+            [FILE] tokenization.py
+        [FILE] validate_shuffled_splits.py
+        [FILE] validate_splits.py
+[DIR]  tests
+    [DIR]  retrieval
+        [FILE] test_data_loader.py
+        [FILE] test_ranking.py
+        [FILE] test_structured_ranker.py

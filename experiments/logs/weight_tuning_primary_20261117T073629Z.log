@@ -1,0 +1,43 @@
+2026-11-17 13:06:29,576 | INFO | =================================================================
+2026-11-17 13:06:29,576 | INFO | REVCOM LARGER-SCALE WEIGHT TUNING
+2026-11-17 13:06:29,576 | INFO | =================================================================
+2026-11-17 13:06:29,576 | INFO | Split: primary
+2026-11-17 13:06:29,576 | INFO | Mode: full
+2026-11-17 13:06:29,576 | INFO | Random seed: 8
+2026-11-17 13:06:29,576 | INFO | Loading split type: primary
+2026-11-17 13:06:29,576 | INFO | Loading source dataset.
+2026-11-17 13:07:18,253 | INFO | Data validation completed successfully.
+2026-11-17 13:07:18,253 | INFO | Corpus rows: 39247
+2026-11-17 13:07:18,253 | INFO | Query rows: 16821
+2026-11-17 13:07:18,269 | INFO | Total rows: 56068
+2026-11-17 13:07:18,269 | INFO | Project/patch groups crossing boundary: 2871
+2026-11-17 13:07:18,311 | INFO | Full corpus rows: 39247
+2026-11-17 13:07:18,312 | INFO | Full query rows: 16821
+2026-11-17 13:07:18,312 | INFO | Running FULL-SPLIT mode; no sampling will be applied.
+2026-11-17 13:07:18,757 | INFO | Selected corpus records: 39247
+2026-11-17 13:07:18,757 | INFO | Selected query records: 16821
+2026-11-17 13:07:18,760 | INFO | Corpus records by project: {'RxJava': 342, 'ansible': 11641, 'django': 9085, 'elasticsearch': 6797, 'kafka': 6585, 'keras': 1195, 'spring-boot': 664, 'youtube-dl': 2938}
+2026-11-17 13:07:18,762 | INFO | Query records by project: {'RxJava': 133, 'ansible': 4967, 'django': 3936, 'elasticsearch': 2885, 'kafka': 2852, 'keras': 534, 'spring-boot': 270, 'youtube-dl': 1244}
+2026-11-17 13:07:18,954 | INFO | Sample manifest: D:\RevCom-Reproduction\results\retrieval\weight_tuning\sample_manifest_primary_20261117T073629Z.csv
+2026-11-17 13:07:18,954 | INFO | Building project-specific BM25 indexes.
+2026-11-17 13:07:19,073 | INFO | Index ready: RxJava (342 records)
+2026-11-17 13:07:25,770 | INFO | Index ready: ansible (11641 records)
+2026-11-17 13:07:27,471 | INFO | Index ready: django (9085 records)
+2026-11-17 13:07:30,169 | INFO | Index ready: elasticsearch (6797 records)
+2026-11-17 13:07:32,794 | INFO | Index ready: kafka (6585 records)
+2026-11-17 13:07:33,078 | INFO | Index ready: keras (1195 records)
+2026-11-17 13:07:33,232 | INFO | Index ready: spring-boot (664 records)
+2026-11-17 13:07:34,353 | INFO | Index ready: youtube-dl (2938 records)
+2026-11-17 13:07:34,353 | INFO | ------------------------------------------------------------
+2026-11-17 13:07:34,353 | INFO | Experiment: baseline_raw
+2026-11-17 13:07:34,353 | INFO | Weights: {'patch': 0.5, 'path': 0.3, 'imports': 0.2}
+2026-11-17 13:07:34,353 | INFO | Normalization: none
+2026-11-17 13:10:57,820 | INFO | baseline_raw: processed 25/16821 queries
+2026-11-17 13:15:41,171 | INFO | baseline_raw: processed 50/16821 queries
+2026-11-17 13:18:44,309 | INFO | baseline_raw: processed 75/16821 queries
+2026-11-17 13:23:46,402 | INFO | baseline_raw: processed 100/16821 queries
+2026-11-17 13:29:04,811 | INFO | baseline_raw: processed 125/16821 queries
+2026-11-17 13:35:30,070 | INFO | baseline_raw: processed 150/16821 queries
+2026-11-17 13:41:30,582 | INFO | baseline_raw: processed 175/16821 queries
+2026-11-17 13:46:59,878 | INFO | baseline_raw: processed 200/16821 queries
+2026-11-17 14:02:11,597 | INFO | baseline_raw: processed 225/16821 queries

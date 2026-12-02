@@ -1,0 +1,20 @@
+2026-11-14 09:57:20,691 | INFO | ============================================================
+2026-11-14 09:57:20,691 | INFO | REVCOM EVALUATION
+2026-11-14 09:57:20,691 | INFO | ============================================================
+2026-11-14 09:57:20,691 | INFO | Split: primary
+2026-11-14 09:57:20,693 | INFO | Input: D:\RevCom-Reproduction\results\retrieval\ablation\ablation_primary_patch_only_20261114T035519Z.csv
+2026-11-14 09:57:21,142 | INFO | Queries loaded: 20
+2026-11-14 09:57:21,142 | INFO | Unique comments requiring embeddings: 158
+2026-11-14 09:57:21,142 | INFO | Precomputing Sentence-BERT embeddings.
+2026-11-14 09:57:21,177 | WARNING | Could not reach the Hub ([Errno 11001] getaddrinfo failed). Using cached commit hash for 'sentence-transformers/stsb-roberta-large'.
+2026-11-14 09:57:21,199 | INFO | Loading SentenceTransformer model from sentence-transformers/stsb-roberta-large.
+2026-11-14 09:57:26,396 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 09:57:26,398 | WARNING | Retrying in 1s [Retry 1/5].
+2026-11-14 09:57:27,402 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 09:57:27,402 | WARNING | Retrying in 2s [Retry 2/5].
+2026-11-14 09:57:29,412 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 09:57:29,412 | WARNING | Retrying in 4s [Retry 3/5].
+2026-11-14 09:57:33,418 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 09:57:33,433 | WARNING | Retrying in 8s [Retry 4/5].
+2026-11-14 09:57:41,437 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 09:57:41,437 | WARNING | Retrying in 8s [Retry 5/5].

@@ -1,0 +1,34 @@
+{
+    "created_at_utc": "2026-11-12T05:03:07.354285+00:00",
+    "split_type": "primary",
+    "protocol": "global_shuffled_row_level",
+    "source_dataset": "D:\\RevCom-Reproduction\\data\\raw\\dataset.csv",
+    "split_manifest": "D:\\RevCom-Reproduction\\data\\splits\\global_shuffled_split_20261112T044852Z.csv",
+    "corpus_rows": 39247,
+    "query_rows": 16821,
+    "total_rows": 56068,
+    "corpus_projects": [
+        "RxJava",
+        "ansible",
+        "django",
+        "elasticsearch",
+        "kafka",
+        "keras",
+        "spring-boot",
+        "youtube-dl"
+    ],
+    "query_projects": [
+        "RxJava",
+        "ansible",
+        "django",
+        "elasticsearch",
+        "kafka",
+        "keras",
+        "spring-boot",
+        "youtube-dl"
+    ],
+    "corpus_unique_patch_groups": 34783,
+    "query_unique_patch_groups": 15876,
+    "patch_group_overlap": 2871,
+    "status": "PASS"
+}

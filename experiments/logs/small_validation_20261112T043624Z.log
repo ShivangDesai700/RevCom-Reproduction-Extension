@@ -1,0 +1,35 @@
+2026-11-12 10:06:24,182 | INFO | ============================================================
+2026-11-12 10:06:24,182 | INFO | REVCOM SMALL REAL-DATA VALIDATION
+2026-11-12 10:06:24,191 | INFO | ============================================================
+2026-11-12 10:06:24,191 | INFO | Loading validated corpus and query splits.
+2026-11-12 10:06:49,634 | INFO | Original corpus size: 39261
+2026-11-12 10:06:49,634 | INFO | Original query size: 16807
+2026-11-12 10:06:49,634 | INFO | Sampling corpus independently by project.
+2026-11-12 10:06:49,854 | INFO | Sampled corpus records: 800
+2026-11-12 10:06:49,856 | INFO | Sampled query records: 20
+2026-11-12 10:06:49,856 | INFO | Corpus projects: ['RxJava', 'ansible', 'django', 'elasticsearch', 'kafka', 'keras', 'spring-boot', 'youtube-dl']
+2026-11-12 10:06:49,858 | INFO | Query projects: ['ansible', 'django', 'elasticsearch', 'kafka', 'keras']
+2026-11-12 10:06:49,858 | INFO | Building project-specific BM25 indexes.
+2026-11-12 10:06:49,859 | INFO | Building index for ansible: 100 records.
+2026-11-12 10:06:49,945 | INFO | Building index for django: 100 records.
+2026-11-12 10:06:49,981 | INFO | Building index for elasticsearch: 100 records.
+2026-11-12 10:06:50,017 | INFO | Building index for kafka: 100 records.
+2026-11-12 10:06:50,051 | INFO | Building index for keras: 100 records.
+2026-11-12 10:06:50,069 | INFO | Project-specific index construction completed in 0.215 seconds.
+2026-11-12 10:06:50,069 | INFO | Starting project-specific retrieval.
+2026-11-12 10:06:51,217 | INFO | Processed 5/20 queries.
+2026-11-12 10:06:53,023 | INFO | Processed 10/20 queries.
+2026-11-12 10:06:53,633 | INFO | Processed 15/20 queries.
+2026-11-12 10:06:54,427 | INFO | Processed 20/20 queries.
+2026-11-12 10:06:54,604 | INFO | Predictions saved: D:\RevCom-Reproduction\results\retrieval\small_validation_predictions_20261112T043624Z.csv
+2026-11-12 10:06:54,622 | INFO | ============================================================
+2026-11-12 10:06:54,624 | INFO | VALIDATION SUMMARY
+2026-11-12 10:06:54,624 | INFO | ============================================================
+2026-11-12 10:06:54,626 | INFO | Expected prediction rows: 200
+2026-11-12 10:06:54,626 | INFO | Actual prediction rows: 200
+2026-11-12 10:06:54,626 | INFO | Same-project retrieval: True
+2026-11-12 10:06:54,627 | INFO | Duplicate query-candidate pairs: 0
+2026-11-12 10:06:54,628 | INFO | Missing recommended comments: 0
+2026-11-12 10:06:54,628 | INFO | Report saved: D:\RevCom-Reproduction\results\retrieval\small_validation_report_20261112T043624Z.json
+2026-11-12 10:06:54,629 | INFO | Validation status: PASS
+2026-11-12 10:06:54,629 | INFO | All validation checks passed.

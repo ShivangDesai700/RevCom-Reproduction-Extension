@@ -1,0 +1,181 @@
+{
+    "experiment": "revcom_weight_tuning",
+    "created_at_utc": "2026-11-14T06:12:25.552650+00:00",
+    "split": "primary",
+    "random_seed": 8,
+    "sampling": {
+        "corpus_per_project": 200,
+        "queries_per_project": 25,
+        "total_corpus_records": 1600,
+        "total_queries": 200,
+        "project_count": 8
+    },
+    "retrieval": {
+        "candidate_pool_size": 10,
+        "top_k": 10,
+        "project_restricted": true,
+        "reranker": "SequenceMatcher"
+    },
+    "baseline_implementation_check": {
+        "status": "PASS",
+        "description": "Raw baseline rankings matched structured_ranker.rank_query for every query."
+    },
+    "experiments": [
+        {
+            "experiment": "baseline_raw",
+            "weights": {
+                "patch": 0.5,
+                "path": 0.3,
+                "imports": 0.2
+            },
+            "normalization": "none",
+            "status": "PASS",
+            "prediction_rows": 2000,
+            "unique_queries": 200,
+            "unique_candidates": 805,
+            "duplicate_pairs": 0,
+            "same_project_only": true,
+            "ten_recommendations_per_query": true,
+            "mean_patch_similarity": 0.12294592781796587,
+            "top1_mean_patch_similarity": 0.3070447922243648,
+            "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\weight_tuning\\weight_tuning_primary_baseline_raw_20261114T060703Z.csv"
+        },
+        {
+            "experiment": "normalized_baseline",
+            "weights": {
+                "patch": 0.5,
+                "path": 0.3,
+                "imports": 0.2
+            },
+            "normalization": "minmax",
+            "status": "PASS",
+            "prediction_rows": 2000,
+            "unique_queries": 200,
+            "unique_candidates": 919,
+            "duplicate_pairs": 0,
+            "same_project_only": true,
+            "ten_recommendations_per_query": true,
+            "mean_patch_similarity": 0.11885500454714201,
+            "top1_mean_patch_similarity": 0.3102272542499566,
+            "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\weight_tuning\\weight_tuning_primary_normalized_baseline_20261114T060703Z.csv"
+        },
+        {
+            "experiment": "patch_focused",
+            "weights": {
+                "patch": 0.7,
+                "path": 0.2,
+                "imports": 0.1
+            },
+            "normalization": "minmax",
+            "status": "PASS",
+            "prediction_rows": 2000,
+            "unique_queries": 200,
+            "unique_candidates": 867,
+            "duplicate_pairs": 0,
+            "same_project_only": true,
+            "ten_recommendations_per_query": true,
+            "mean_patch_similarity": 0.12143141224436843,
+            "top1_mean_patch_similarity": 0.30772539013718914,
+            "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\weight_tuning\\weight_tuning_primary_patch_focused_20261114T060703Z.csv"
+        },
+        {
+            "experiment": "balanced",
+            "weights": {
+                "patch": 0.4,
+                "path": 0.4,
+                "imports": 0.2
+            },
+            "normalization": "minmax",
+            "status": "PASS",
+            "prediction_rows": 2000,
+            "unique_queries": 200,
+            "unique_candidates": 959,
+            "duplicate_pairs": 0,
+            "same_project_only": true,
+            "ten_recommendations_per_query": true,
+            "mean_patch_similarity": 0.11449134486746808,
+            "top1_mean_patch_similarity": 0.31038192288798677,
+            "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\weight_tuning\\weight_tuning_primary_balanced_20261114T060703Z.csv"
+        },
+        {
+            "experiment": "path_focused",
+            "weights": {
+                "patch": 0.3,
+                "path": 0.5,
+                "imports": 0.2
+            },
+            "normalization": "minmax",
+            "status": "PASS",
+            "prediction_rows": 2000,
+            "unique_queries": 200,
+            "unique_candidates": 998,
+            "duplicate_pairs": 0,
+            "same_project_only": true,
+            "ten_recommendations_per_query": true,
+            "mean_patch_similarity": 0.11189642355872845,
+            "top1_mean_patch_similarity": 0.31030282468259224,
+            "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\weight_tuning\\weight_tuning_primary_path_focused_20261114T060703Z.csv"
+        },
+        {
+            "experiment": "import_focused",
+            "weights": {
+                "patch": 0.4,
+                "path": 0.2,
+                "imports": 0.4
+            },
+            "normalization": "minmax",
+            "status": "PASS",
+            "prediction_rows": 2000,
+            "unique_queries": 200,
+            "unique_candidates": 948,
+            "duplicate_pairs": 0,
+            "same_project_only": true,
+            "ten_recommendations_per_query": true,
+            "mean_patch_similarity": 0.11207227807274216,
+            "top1_mean_patch_similarity": 0.3105567707341948,
+            "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\weight_tuning\\weight_tuning_primary_import_focused_20261114T060703Z.csv"
+        },
+        {
+            "experiment": "patch_dominant",
+            "weights": {
+                "patch": 0.6,
+                "path": 0.3,
+                "imports": 0.1
+            },
+            "normalization": "minmax",
+            "status": "PASS",
+            "prediction_rows": 2000,
+            "unique_queries": 200,
+            "unique_candidates": 900,
+            "duplicate_pairs": 0,
+            "same_project_only": true,
+            "ten_recommendations_per_query": true,
+            "mean_patch_similarity": 0.120853700083412,
+            "top1_mean_patch_similarity": 0.3097572849324406,
+            "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\weight_tuning\\weight_tuning_primary_patch_dominant_20261114T060703Z.csv"
+        },
+        {
+            "experiment": "equal_weights",
+            "weights": {
+                "patch": 0.333,
+                "path": 0.333,
+                "imports": 0.334
+            },
+            "normalization": "minmax",
+            "status": "PASS",
+            "prediction_rows": 2000,
+            "unique_queries": 200,
+            "unique_candidates": 976,
+            "duplicate_pairs": 0,
+            "same_project_only": true,
+            "ten_recommendations_per_query": true,
+            "mean_patch_similarity": 0.1118349304659076,
+            "top1_mean_patch_similarity": 0.31160568668213673,
+            "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\weight_tuning\\weight_tuning_primary_equal_weights_20261114T060703Z.csv"
+        }
+    ],
+    "sample_manifest": "D:\\RevCom-Reproduction\\results\\retrieval\\weight_tuning\\sample_manifest_primary_20261114T060703Z.csv",
+    "elapsed_seconds": 322.029,
+    "status": "PASS",
+    "note": "Sampled weight-tuning experiment. Normalized scoring is experimental and is not part of the original RevCom baseline."
+}

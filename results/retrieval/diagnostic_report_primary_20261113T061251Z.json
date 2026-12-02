@@ -1,0 +1,178 @@
+{
+  "created_at_utc": "2026-11-13T06:13:15.686124+00:00",
+  "experiment": "project_specific_retrieval_diagnostics",
+  "split_type": "primary",
+  "random_seed": 8,
+  "sampling": {
+    "corpus_sample_per_project": 100,
+    "query_sample_size": 20,
+    "sampled_corpus_records": 800,
+    "sampled_query_records": 20
+  },
+  "projects": {
+    "ansible": {
+      "corpus_records": 100,
+      "query_records": 6
+    },
+    "django": {
+      "corpus_records": 100,
+      "query_records": 5
+    },
+    "elasticsearch": {
+      "corpus_records": 100,
+      "query_records": 5
+    },
+    "kafka": {
+      "corpus_records": 100,
+      "query_records": 3
+    },
+    "keras": {
+      "corpus_records": 100,
+      "query_records": 1
+    }
+  },
+  "retrieval": {
+    "method": "Structured BM25 with patch-based reranking",
+    "patch_weight": 0.5,
+    "path_weight": 0.3,
+    "import_weight": 0.2,
+    "candidate_pool_size": 10,
+    "top_k": 10,
+    "project_restricted_retrieval": true
+  },
+  "diagnostics": {
+    "score_statistics": {
+      "patch_bm25_score": {
+        "count": 200,
+        "min": 83.72902467223794,
+        "max": 10995.325892885836,
+        "mean": 1371.835379648574,
+        "median": 513.1513245874012,
+        "std": 2357.6995399709317
+      },
+      "path_bm25_score": {
+        "count": 200,
+        "min": 0.0,
+        "max": 21.36559006672231,
+        "mean": 3.419530359112257,
+        "median": 2.980304276397165,
+        "std": 2.5654619018508957
+      },
+      "import_bm25_score": {
+        "count": 200,
+        "min": 6.681742254534956,
+        "max": 278.34880328458655,
+        "mean": 57.325951291744985,
+        "median": 28.412353660876406,
+        "std": 67.54997280780952
+      },
+      "combined_bm25_score": {
+        "count": 200,
+        "min": 76.32806518939063,
+        "max": 5517.452122522259,
+        "mean": 698.4087391903695,
+        "median": 272.08718447748015,
+        "std": 1179.658323438657
+      },
+      "patch_similarity": {
+        "count": 200,
+        "min": 0.0042781393106772715,
+        "max": 0.5012968639471823,
+        "mean": 0.09069272721684353,
+        "median": 0.051163067404366706,
+        "std": 0.10578043774634649
+      }
+    },
+    "top_1_score_statistics": {
+      "patch_bm25_score": {
+        "count": 20,
+        "min": 90.41464548529358,
+        "max": 10644.348518150764,
+        "mean": 1364.5293407786323,
+        "median": 485.4486716404243,
+        "std": 2385.646769460206
+      },
+      "path_bm25_score": {
+        "count": 20,
+        "min": 0.0,
+        "max": 7.277132764894782,
+        "mean": 3.200829107575867,
+        "median": 2.980304276397165,
+        "std": 1.9494946250957652
+      },
+      "import_bm25_score": {
+        "count": 20,
+        "min": 9.88746026605601,
+        "max": 254.05758571716171,
+        "mean": 59.04383626321179,
+        "median": 31.391375803587948,
+        "std": 68.52664008649735
+      },
+      "combined_bm25_score": {
+        "count": 20,
+        "min": 78.50650247054094,
+        "max": 5340.898229466254,
+        "mean": 695.0336863742313,
+        "median": 270.2812150148161,
+        "std": 1193.6767032797873
+      },
+      "patch_similarity": {
+        "count": 20,
+        "min": 0.04427333974975938,
+        "max": 0.5012968639471823,
+        "mean": 0.17338646468959276,
+        "median": 0.12517128852526024,
+        "std": 0.15116299289618912
+      }
+    },
+    "missing_values": {
+      "query_id": 0,
+      "query_project": 0,
+      "query_gold_comment": 0,
+      "query_patch": 0,
+      "rank": 0,
+      "candidate_id": 0,
+      "candidate_project": 0,
+      "recommended_comment": 0,
+      "bm25_score": 0,
+      "patch_similarity": 0,
+      "patch_bm25_score": 0,
+      "path_bm25_score": 0,
+      "import_bm25_score": 0,
+      "combined_bm25_score": 0,
+      "candidate_patch": 0
+    }
+  },
+  "prediction_integrity": {
+    "expected_prediction_rows": 200,
+    "actual_prediction_rows": 200,
+    "unique_query_ids": 20,
+    "unique_corpus_ids": 800,
+    "corpus_query_id_overlap": 0,
+    "duplicate_query_candidate_pairs": 0,
+    "missing_recommended_comments": 0
+  },
+  "timing_seconds": {
+    "index_construction": 0.203,
+    "ranking": 3.239,
+    "total": 24.1
+  },
+  "checks": {
+    "expected_row_count": true,
+    "valid_ranks": true,
+    "finite_diagnostic_scores": true,
+    "combined_score_matches_legacy_bm25_score": true,
+    "candidate_ids_belong_to_sampled_corpus": true,
+    "same_project_retrieval": true,
+    "no_duplicate_query_candidate_pairs": true,
+    "all_queries_have_expected_predictions": true,
+    "no_missing_recommended_comments": true,
+    "required_diagnostic_columns_present": true
+  },
+  "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\diagnostic_predictions_primary_20261113T061251Z.csv",
+  "json_report_file": "D:\\RevCom-Reproduction\\results\\retrieval\\diagnostic_report_primary_20261113T061251Z.json",
+  "markdown_report_file": "D:\\RevCom-Reproduction\\results\\retrieval\\diagnostic_summary_primary_20261113T061251Z.md",
+  "log_file": "D:\\RevCom-Reproduction\\experiments\\logs\\small_validation_primary_20261113T061251Z.log",
+  "status": "PASS",
+  "note": "Diagnostic sampled experiment only. This is not comparable to the paper's full evaluation. Ranking logic is intended to remain unchanged."
+}

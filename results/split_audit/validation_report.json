@@ -1,0 +1,18 @@
+{
+  "source_rows": 56068,
+  "manifest_rows": 56068,
+  "source_unique_ids": 56068,
+  "manifest_unique_ids": 56068,
+  "all_source_ids_preserved": true,
+  "valid_split_labels": [
+    "corpus",
+    "query"
+  ],
+  "no_missing_split_labels": true,
+  "only_corpus_or_query": true,
+  "patch_groups_crossing_boundary": 0,
+  "no_patch_group_leakage": true,
+  "all_manifest_rows_match_source": true,
+  "patch_hashes_match_source": true,
+  "status": "PASS"
+}

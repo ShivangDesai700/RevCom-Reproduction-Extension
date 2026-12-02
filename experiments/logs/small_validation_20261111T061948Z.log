@@ -1,0 +1,13 @@
+2026-11-11 11:49:48,224 | INFO | Loading and validating the dataset split.
+2026-11-11 11:50:12,062 | INFO | Sample corpus size: 500
+2026-11-11 11:50:12,062 | INFO | Sample query size: 20
+2026-11-11 11:50:12,062 | INFO | Preprocessing corpus fields and building BM25 indexes.
+2026-11-11 11:50:12,277 | INFO | Index construction took 0.215 seconds.
+2026-11-11 11:50:12,277 | INFO | Ranking sampled queries.
+2026-11-11 11:50:14,772 | INFO | Processed 5/20 queries.
+2026-11-11 11:50:18,048 | INFO | Processed 10/20 queries.
+2026-11-11 11:50:19,190 | INFO | Processed 15/20 queries.
+2026-11-11 11:50:20,476 | INFO | Processed 20/20 queries.
+2026-11-11 11:50:20,647 | INFO | Predictions saved to: D:\RevCom-Reproduction\results\retrieval\small_validation_predictions_20261111T061948Z.csv
+2026-11-11 11:50:20,647 | INFO | Report saved to: D:\RevCom-Reproduction\results\retrieval\small_validation_report_20261111T061948Z.json
+2026-11-11 11:50:20,647 | INFO | Validation status: PASS

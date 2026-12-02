@@ -1,0 +1,19 @@
+{
+    "source_rows": 56068,
+    "manifest_rows": 56068,
+    "row_count_matches": true,
+    "source_ids_unique": true,
+    "manifest_ids_unique": true,
+    "all_source_ids_preserved": true,
+    "valid_split_labels": true,
+    "no_missing_split_labels": true,
+    "no_id_overlap": true,
+    "all_ids_assigned": true,
+    "exact_official_corpus_assignment": true,
+    "exact_official_query_assignment": true,
+    "all_manifest_projects_match": true,
+    "all_patch_hashes_match": true,
+    "overlapping_patch_groups": 2871,
+    "patch_overlap_is_informational": true,
+    "status": "PASS"
+}

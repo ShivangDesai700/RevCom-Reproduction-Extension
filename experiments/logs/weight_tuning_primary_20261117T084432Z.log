@@ -1,0 +1,78 @@
+2026-11-17 14:14:32,786 | INFO | =================================================================
+2026-11-17 14:14:32,787 | INFO | REVCOM LARGER-SCALE WEIGHT TUNING
+2026-11-17 14:14:32,787 | INFO | =================================================================
+2026-11-17 14:14:32,788 | INFO | Split: primary
+2026-11-17 14:14:32,788 | INFO | Mode: sampled
+2026-11-17 14:14:32,788 | INFO | Random seed: 8
+2026-11-17 14:14:32,789 | INFO | Loading split type: primary
+2026-11-17 14:14:32,789 | INFO | Loading source dataset.
+2026-11-17 14:14:56,777 | INFO | Data validation completed successfully.
+2026-11-17 14:14:56,777 | INFO | Corpus rows: 39247
+2026-11-17 14:14:56,777 | INFO | Query rows: 16821
+2026-11-17 14:14:56,777 | INFO | Total rows: 56068
+2026-11-17 14:14:56,777 | INFO | Project/patch groups crossing boundary: 2871
+2026-11-17 14:14:56,793 | INFO | Full corpus rows: 39247
+2026-11-17 14:14:56,793 | INFO | Full query rows: 16821
+2026-11-17 14:14:56,793 | INFO | Running sampled validation mode.
+2026-11-17 14:14:56,888 | INFO | CORPUS sample: RxJava = 200 records
+2026-11-17 14:14:56,888 | INFO | CORPUS sample: ansible = 200 records
+2026-11-17 14:14:56,888 | INFO | CORPUS sample: django = 200 records
+2026-11-17 14:14:56,888 | INFO | CORPUS sample: elasticsearch = 200 records
+2026-11-17 14:14:56,895 | INFO | CORPUS sample: kafka = 200 records
+2026-11-17 14:14:56,895 | INFO | CORPUS sample: keras = 200 records
+2026-11-17 14:14:56,895 | INFO | CORPUS sample: spring-boot = 200 records
+2026-11-17 14:14:56,895 | INFO | CORPUS sample: youtube-dl = 200 records
+2026-11-17 14:14:56,906 | INFO | QUERY sample: RxJava = 25 records
+2026-11-17 14:14:56,906 | INFO | QUERY sample: ansible = 25 records
+2026-11-17 14:14:56,906 | INFO | QUERY sample: django = 25 records
+2026-11-17 14:14:56,906 | INFO | QUERY sample: elasticsearch = 25 records
+2026-11-17 14:14:56,906 | INFO | QUERY sample: kafka = 25 records
+2026-11-17 14:14:56,906 | INFO | QUERY sample: keras = 25 records
+2026-11-17 14:14:56,906 | INFO | QUERY sample: spring-boot = 25 records
+2026-11-17 14:14:56,906 | INFO | QUERY sample: youtube-dl = 25 records
+2026-11-17 14:14:56,955 | INFO | Selected corpus records: 1600
+2026-11-17 14:14:56,955 | INFO | Selected query records: 200
+2026-11-17 14:14:56,955 | INFO | Corpus records by project: {'RxJava': 200, 'ansible': 200, 'django': 200, 'elasticsearch': 200, 'kafka': 200, 'keras': 200, 'spring-boot': 200, 'youtube-dl': 200}
+2026-11-17 14:14:56,955 | INFO | Query records by project: {'RxJava': 25, 'ansible': 25, 'django': 25, 'elasticsearch': 25, 'kafka': 25, 'keras': 25, 'spring-boot': 25, 'youtube-dl': 25}
+2026-11-17 14:14:57,050 | INFO | Sample manifest: D:\RevCom-Reproduction\results\retrieval\weight_tuning\sample_manifest_primary_20261117T084432Z.csv
+2026-11-17 14:14:57,050 | INFO | Building project-specific BM25 indexes.
+2026-11-17 14:14:57,144 | INFO | Index ready: RxJava (200 records)
+2026-11-17 14:14:57,253 | INFO | Index ready: ansible (200 records)
+2026-11-17 14:14:57,288 | INFO | Index ready: django (200 records)
+2026-11-17 14:14:57,387 | INFO | Index ready: elasticsearch (200 records)
+2026-11-17 14:14:57,469 | INFO | Index ready: kafka (200 records)
+2026-11-17 14:14:57,505 | INFO | Index ready: keras (200 records)
+2026-11-17 14:14:57,554 | INFO | Index ready: spring-boot (200 records)
+2026-11-17 14:14:57,631 | INFO | Index ready: youtube-dl (200 records)
+2026-11-17 14:14:57,634 | INFO | Prepared output for experiment: baseline_raw
+2026-11-17 14:14:57,635 | INFO | Prepared output for experiment: normalized_baseline
+2026-11-17 14:14:57,635 | INFO | Prepared output for experiment: patch_focused
+2026-11-17 14:14:57,636 | INFO | Prepared output for experiment: balanced
+2026-11-17 14:14:57,636 | INFO | Prepared output for experiment: path_focused
+2026-11-17 14:14:57,636 | INFO | Prepared output for experiment: import_focused
+2026-11-17 14:14:57,637 | INFO | Prepared output for experiment: patch_dominant
+2026-11-17 14:14:57,637 | INFO | Prepared output for experiment: equal_weights
+2026-11-17 14:16:24,958 | INFO | Shared BM25 scoring and all configurations: processed 112/200 queries
+2026-11-17 14:17:20,094 | INFO | Shared BM25 scoring and all configurations: processed 200/200 queries
+2026-11-17 14:17:20,418 | INFO | Saved predictions: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_primary_baseline_raw_20261117T084432Z.csv
+2026-11-17 14:17:20,418 | INFO | Validation: PASS
+2026-11-17 14:17:20,538 | INFO | Saved predictions: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_primary_normalized_baseline_20261117T084432Z.csv
+2026-11-17 14:17:20,538 | INFO | Validation: PASS
+2026-11-17 14:17:20,703 | INFO | Saved predictions: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_primary_patch_focused_20261117T084432Z.csv
+2026-11-17 14:17:20,703 | INFO | Validation: PASS
+2026-11-17 14:17:20,838 | INFO | Saved predictions: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_primary_balanced_20261117T084432Z.csv
+2026-11-17 14:17:20,838 | INFO | Validation: PASS
+2026-11-17 14:17:20,958 | INFO | Saved predictions: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_primary_path_focused_20261117T084432Z.csv
+2026-11-17 14:17:20,958 | INFO | Validation: PASS
+2026-11-17 14:17:21,280 | INFO | Saved predictions: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_primary_import_focused_20261117T084432Z.csv
+2026-11-17 14:17:21,280 | INFO | Validation: PASS
+2026-11-17 14:17:21,436 | INFO | Saved predictions: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_primary_patch_dominant_20261117T084432Z.csv
+2026-11-17 14:17:21,436 | INFO | Validation: PASS
+2026-11-17 14:17:21,585 | INFO | Saved predictions: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_primary_equal_weights_20261117T084432Z.csv
+2026-11-17 14:17:21,585 | INFO | Validation: PASS
+2026-11-17 14:17:21,601 | INFO | =================================================================
+2026-11-17 14:17:21,601 | INFO | WEIGHT TUNING COMPLETED
+2026-11-17 14:17:21,601 | INFO | Report: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_report_primary_20261117T084432Z.json
+2026-11-17 14:17:21,601 | INFO | Elapsed seconds: 168.81
+2026-11-17 14:17:21,601 | INFO | Status: PASS
+2026-11-17 14:17:21,601 | INFO | Log: D:\RevCom-Reproduction\experiments\logs\weight_tuning_primary_20261117T084432Z.log

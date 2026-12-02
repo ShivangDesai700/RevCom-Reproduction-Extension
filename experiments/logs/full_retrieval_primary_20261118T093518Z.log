@@ -1,0 +1,55 @@
+2026-11-18 15:05:18,689 | INFO | ======================================================================
+2026-11-18 15:05:18,689 | INFO | REVCOM FULL BASELINE RETRIEVAL
+2026-11-18 15:05:18,689 | INFO | ======================================================================
+2026-11-18 15:05:18,689 | INFO | Split: primary
+2026-11-18 15:05:18,689 | INFO | Top K: 10
+2026-11-18 15:05:18,689 | INFO | Candidate pool: 10
+2026-11-18 15:05:18,689 | INFO | Field weights: {'patch': 0.5, 'path': 0.3, 'import_tokens': 0.2}
+2026-11-18 15:05:18,689 | INFO | Verification queries: 20
+2026-11-18 15:05:18,697 | INFO | Loading dataset split.
+2026-11-18 15:05:18,697 | INFO | Loading split type: primary
+2026-11-18 15:05:18,697 | INFO | Loading source dataset.
+2026-11-18 15:05:25,289 | INFO | Data validation completed successfully.
+2026-11-18 15:05:25,289 | INFO | Corpus rows: 39247
+2026-11-18 15:05:25,289 | INFO | Query rows: 16821
+2026-11-18 15:05:25,289 | INFO | Total rows: 56068
+2026-11-18 15:05:25,289 | INFO | Project/patch groups crossing boundary: 2871
+2026-11-18 15:05:25,289 | INFO | Corpus size: 39247
+2026-11-18 15:05:25,289 | INFO | Query size: 16821
+2026-11-18 15:05:25,486 | INFO | Testing mode enabled. Queries selected: 20
+2026-11-18 15:05:25,489 | INFO | Unique corpus IDs: 39247
+2026-11-18 15:05:25,489 | INFO | Unique query IDs: 20
+2026-11-18 15:05:25,489 | INFO | Corpus distribution:
+2026-11-18 15:05:25,489 | INFO |   RxJava: 342
+2026-11-18 15:05:25,489 | INFO |   ansible: 11641
+2026-11-18 15:05:25,489 | INFO |   django: 9085
+2026-11-18 15:05:25,489 | INFO |   elasticsearch: 6797
+2026-11-18 15:05:25,489 | INFO |   kafka: 6585
+2026-11-18 15:05:25,489 | INFO |   keras: 1195
+2026-11-18 15:05:25,489 | INFO |   spring-boot: 664
+2026-11-18 15:05:25,494 | INFO |   youtube-dl: 2938
+2026-11-18 15:05:25,494 | INFO | Query distribution:
+2026-11-18 15:05:25,494 | INFO |   ansible: 20
+2026-11-18 15:05:25,494 | INFO | Building project-specific indexes.
+2026-11-18 15:05:25,495 | INFO | Building index for project: ansible | Corpus: 11641
+2026-11-18 15:05:29,065 | INFO | Completed building 1 project indexes.
+2026-11-18 15:05:29,065 | INFO | Starting retrieval.
+2026-11-18 15:07:11,788 | INFO | Progress: 20/20 queries | 200 rows | elapsed 1.9 min | ETA 0.0 min
+2026-11-18 15:07:11,788 | INFO | Retrieval generation finished.
+2026-11-18 15:07:11,788 | INFO | Validating generated file.
+2026-11-18 15:07:11,805 | INFO | ======================================================================
+2026-11-18 15:07:11,805 | INFO | FULL RETRIEVAL COMPLETED SUCCESSFULLY
+2026-11-18 15:07:11,805 | INFO | ======================================================================
+2026-11-18 15:07:11,806 | INFO | Split: primary
+2026-11-18 15:07:11,806 | INFO | Queries processed: 20
+2026-11-18 15:07:11,806 | INFO | Corpus size: 39247
+2026-11-18 15:07:11,806 | INFO | Prediction rows: 200
+2026-11-18 15:07:11,806 | INFO | Predictions/query: 10
+2026-11-18 15:07:11,807 | INFO | Field weights: {'patch': 0.5, 'path': 0.3, 'import_tokens': 0.2}
+2026-11-18 15:07:11,807 | INFO | Candidate pool: 10
+2026-11-18 15:07:11,807 | INFO | Top K: 10
+2026-11-18 15:07:11,807 | INFO | Ranking verification: PASS
+2026-11-18 15:07:11,807 | INFO | CSV validation: PASS
+2026-11-18 15:07:11,807 | INFO | Output: C:\RevCom-Reproduction\results\retrieval\full_predictions_primary_20261118T093518Z.csv
+2026-11-18 15:07:11,807 | INFO | Elapsed time: 1.89 minutes
+2026-11-18 15:07:11,807 | INFO | Log file: C:\RevCom-Reproduction\experiments\logs\full_retrieval_primary_20261118T093518Z.log

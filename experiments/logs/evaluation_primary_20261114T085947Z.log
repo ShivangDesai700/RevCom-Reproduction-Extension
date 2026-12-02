@@ -1,0 +1,64 @@
+2026-11-14 14:29:47,532 | INFO | ============================================================
+2026-11-14 14:29:47,532 | INFO | REVCOM EVALUATION
+2026-11-14 14:29:47,533 | INFO | ============================================================
+2026-11-14 14:29:47,533 | INFO | Split: primary
+2026-11-14 14:29:47,533 | INFO | Input: D:\RevCom-Reproduction\results\retrieval\weight_tuning\weight_tuning_primary_import_focused_20261114T060703Z.csv
+2026-11-14 14:29:47,884 | INFO | Queries loaded: 200
+2026-11-14 14:29:47,884 | INFO | Unique comments requiring embeddings: 1139
+2026-11-14 14:29:47,884 | INFO | Precomputing Sentence-BERT embeddings.
+2026-11-14 14:29:48,301 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large "HTTP/1.1 200 OK"
+2026-11-14 14:29:48,301 | INFO | Loading SentenceTransformer model from sentence-transformers/stsb-roberta-large.
+2026-11-14 14:29:52,970 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-14 14:29:53,235 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-14 14:34:33,041 | INFO | Embedding generation completed in 285.14 seconds.
+2026-11-14 14:34:33,188 | INFO | Evaluated 5/200 queries.
+2026-11-14 14:34:33,234 | INFO | Evaluated 10/200 queries.
+2026-11-14 14:34:33,317 | INFO | Evaluated 15/200 queries.
+2026-11-14 14:34:33,403 | INFO | Evaluated 20/200 queries.
+2026-11-14 14:34:33,476 | INFO | Evaluated 25/200 queries.
+2026-11-14 14:34:33,534 | INFO | Evaluated 30/200 queries.
+2026-11-14 14:34:33,616 | INFO | Evaluated 35/200 queries.
+2026-11-14 14:34:33,673 | INFO | Evaluated 40/200 queries.
+2026-11-14 14:34:33,717 | INFO | Evaluated 45/200 queries.
+2026-11-14 14:34:33,787 | INFO | Evaluated 50/200 queries.
+2026-11-14 14:34:33,854 | INFO | Evaluated 55/200 queries.
+2026-11-14 14:34:33,927 | INFO | Evaluated 60/200 queries.
+2026-11-14 14:34:33,997 | INFO | Evaluated 65/200 queries.
+2026-11-14 14:34:34,083 | INFO | Evaluated 70/200 queries.
+2026-11-14 14:34:34,159 | INFO | Evaluated 75/200 queries.
+2026-11-14 14:34:34,219 | INFO | Evaluated 80/200 queries.
+2026-11-14 14:34:34,302 | INFO | Evaluated 85/200 queries.
+2026-11-14 14:34:34,383 | INFO | Evaluated 90/200 queries.
+2026-11-14 14:34:34,482 | INFO | Evaluated 95/200 queries.
+2026-11-14 14:34:34,581 | INFO | Evaluated 100/200 queries.
+2026-11-14 14:34:34,682 | INFO | Evaluated 105/200 queries.
+2026-11-14 14:34:34,805 | INFO | Evaluated 110/200 queries.
+2026-11-14 14:34:34,899 | INFO | Evaluated 115/200 queries.
+2026-11-14 14:34:34,999 | INFO | Evaluated 120/200 queries.
+2026-11-14 14:34:35,081 | INFO | Evaluated 125/200 queries.
+2026-11-14 14:34:35,170 | INFO | Evaluated 130/200 queries.
+2026-11-14 14:34:35,242 | INFO | Evaluated 135/200 queries.
+2026-11-14 14:34:35,303 | INFO | Evaluated 140/200 queries.
+2026-11-14 14:34:35,383 | INFO | Evaluated 145/200 queries.
+2026-11-14 14:34:35,486 | INFO | Evaluated 150/200 queries.
+2026-11-14 14:34:35,566 | INFO | Evaluated 155/200 queries.
+2026-11-14 14:34:35,641 | INFO | Evaluated 160/200 queries.
+2026-11-14 14:34:35,729 | INFO | Evaluated 165/200 queries.
+2026-11-14 14:34:35,794 | INFO | Evaluated 170/200 queries.
+2026-11-14 14:34:35,880 | INFO | Evaluated 175/200 queries.
+2026-11-14 14:34:35,963 | INFO | Evaluated 180/200 queries.
+2026-11-14 14:34:35,999 | INFO | Evaluated 185/200 queries.
+2026-11-14 14:34:36,057 | INFO | Evaluated 190/200 queries.
+2026-11-14 14:34:36,128 | INFO | Evaluated 195/200 queries.
+2026-11-14 14:34:36,166 | INFO | Evaluated 200/200 queries.
+2026-11-14 14:34:36,492 | INFO | ============================================================
+2026-11-14 14:34:36,492 | INFO | EVALUATION RESULTS
+2026-11-14 14:34:36,492 | INFO | ============================================================
+2026-11-14 14:34:36,492 | INFO | Top-1 | PP: 1.50% | BLEU: 0.1098 | SS official: 0.2774 | SS corrected: 0.2919
+2026-11-14 14:34:36,492 | INFO | Top-3 | PP: 1.50% | BLEU: 0.1645 | SS official: 0.3650 | SS corrected: 0.3800
+2026-11-14 14:34:36,492 | INFO | Top-5 | PP: 1.50% | BLEU: 0.1850 | SS official: 0.3977 | SS corrected: 0.4127
+2026-11-14 14:34:36,492 | INFO | Top-10 | PP: 1.50% | BLEU: 0.2245 | SS official: 0.4374 | SS corrected: 0.4524
+2026-11-14 14:34:36,492 | INFO | Summary: D:\RevCom-Reproduction\results\evaluation\primary\evaluation_summary_20261114T085947Z.csv
+2026-11-14 14:34:36,492 | INFO | Per-query results: D:\RevCom-Reproduction\results\evaluation\primary\evaluation_per_query_20261114T085947Z.csv
+2026-11-14 14:34:36,492 | INFO | JSON report: D:\RevCom-Reproduction\results\evaluation\primary\evaluation_report_20261114T085947Z.json
+2026-11-14 14:34:36,492 | INFO | Evaluation completed in 288.97 seconds.

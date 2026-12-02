@@ -1,0 +1,71 @@
+{
+  "created_at_utc": "2026-11-12T05:18:38.296419+00:00",
+  "experiment": "project_specific_small_validation",
+  "split_type": "primary",
+  "random_seed": 8,
+  "sampling": {
+    "corpus_sample_per_project": 100,
+    "query_sample_size": 20,
+    "sampled_corpus_records": 800,
+    "sampled_query_records": 20
+  },
+  "projects": {
+    "ansible": {
+      "corpus_records": 100,
+      "query_records": 6
+    },
+    "django": {
+      "corpus_records": 100,
+      "query_records": 5
+    },
+    "elasticsearch": {
+      "corpus_records": 100,
+      "query_records": 5
+    },
+    "kafka": {
+      "corpus_records": 100,
+      "query_records": 3
+    },
+    "keras": {
+      "corpus_records": 100,
+      "query_records": 1
+    }
+  },
+  "retrieval": {
+    "method": "Structured BM25 with patch-based reranking",
+    "patch_weight": 0.5,
+    "path_weight": 0.3,
+    "import_weight": 0.2,
+    "candidate_pool_size": 10,
+    "top_k": 10,
+    "project_restricted_retrieval": true
+  },
+  "prediction_integrity": {
+    "expected_prediction_rows": 200,
+    "actual_prediction_rows": 200,
+    "unique_query_ids": 20,
+    "unique_corpus_ids": 800,
+    "corpus_query_id_overlap": 0,
+    "duplicate_query_candidate_pairs": 0,
+    "missing_recommended_comments": 0
+  },
+  "timing_seconds": {
+    "index_construction": 0.217,
+    "ranking": 3.374,
+    "total": 28.37
+  },
+  "checks": {
+    "expected_row_count": true,
+    "valid_ranks": true,
+    "finite_bm25_scores": true,
+    "candidate_ids_belong_to_sampled_corpus": true,
+    "same_project_retrieval": true,
+    "no_duplicate_query_candidate_pairs": true,
+    "all_queries_have_expected_predictions": true,
+    "no_missing_recommended_comments": true
+  },
+  "prediction_file": "D:\\RevCom-Reproduction\\results\\retrieval\\small_validation_predictions_primary_20261112T051809Z.csv",
+  "log_file": "D:\\RevCom-Reproduction\\experiments\\logs\\small_validation_primary_20261112T051809Z.log",
+  "status": "PASS",
+  "note": "Debugging validation only. This sampled experiment is not comparable to the paper's full evaluation results."
+}

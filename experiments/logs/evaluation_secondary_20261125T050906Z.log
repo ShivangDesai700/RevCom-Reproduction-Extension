@@ -1,0 +1,35 @@
+2026-11-25 10:39:06,557 | INFO | ============================================================
+2026-11-25 10:39:06,557 | INFO | REVCOM EVALUATION
+2026-11-25 10:39:06,557 | INFO | ============================================================
+2026-11-25 10:39:06,557 | INFO | Split: secondary
+2026-11-25 10:39:06,557 | INFO | Input: C:\RevCom-Reproduction\results\retrieval\full_predictions_secondary_20261125T050226Z.csv
+2026-11-25 10:39:06,567 | INFO | Queries loaded: 40
+2026-11-25 10:39:06,597 | INFO | Selected evaluation device: cuda
+2026-11-25 10:39:06,597 | INFO | GPU: NVIDIA GeForce RTX 4090
+2026-11-25 10:39:06,597 | INFO | Unique comments requiring embeddings: 414
+2026-11-25 10:39:06,597 | INFO | Precomputing Sentence-BERT embeddings.
+2026-11-25 10:39:06,907 | INFO | HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-11-25 10:39:07,168 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large "HTTP/1.1 200 OK"
+2026-11-25 10:39:07,185 | INFO | Loading SentenceTransformer model from sentence-transformers/stsb-roberta-large.
+2026-11-25 10:39:08,260 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-25 10:39:08,507 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-25 10:39:09,510 | INFO | Embedding generation completed in 2.91 seconds.
+2026-11-25 10:39:09,539 | INFO | Evaluated 5/40 queries.
+2026-11-25 10:39:09,572 | INFO | Evaluated 10/40 queries.
+2026-11-25 10:39:09,601 | INFO | Evaluated 15/40 queries.
+2026-11-25 10:39:09,630 | INFO | Evaluated 20/40 queries.
+2026-11-25 10:39:09,654 | INFO | Evaluated 25/40 queries.
+2026-11-25 10:39:09,677 | INFO | Evaluated 30/40 queries.
+2026-11-25 10:39:09,703 | INFO | Evaluated 35/40 queries.
+2026-11-25 10:39:09,736 | INFO | Evaluated 40/40 queries.
+2026-11-25 10:39:09,737 | INFO | ============================================================
+2026-11-25 10:39:09,737 | INFO | EVALUATION RESULTS
+2026-11-25 10:39:09,737 | INFO | ============================================================
+2026-11-25 10:39:09,737 | INFO | Top-1 | PP: 2.50% | BLEU: 0.1662 | SS official: 0.3075 | SS corrected: 0.3325
+2026-11-25 10:39:09,737 | INFO | Top-3 | PP: 2.50% | BLEU: 0.2086 | SS official: 0.3674 | SS corrected: 0.3924
+2026-11-25 10:39:09,737 | INFO | Top-5 | PP: 2.50% | BLEU: 0.2514 | SS official: 0.4285 | SS corrected: 0.4535
+2026-11-25 10:39:09,737 | INFO | Top-10 | PP: 2.50% | BLEU: 0.2675 | SS official: 0.4543 | SS corrected: 0.4793
+2026-11-25 10:39:09,737 | INFO | Summary: C:\RevCom-Reproduction\results\evaluation\secondary\evaluation_summary_20261125T050906Z.csv
+2026-11-25 10:39:09,737 | INFO | Per-query results: C:\RevCom-Reproduction\results\evaluation\secondary\evaluation_per_query_20261125T050906Z.csv
+2026-11-25 10:39:09,737 | INFO | JSON report: C:\RevCom-Reproduction\results\evaluation\secondary\evaluation_report_20261125T050906Z.json
+2026-11-25 10:39:09,737 | INFO | Evaluation completed in 3.18 seconds.

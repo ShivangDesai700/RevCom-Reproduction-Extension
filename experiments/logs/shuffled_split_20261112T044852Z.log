@@ -1,0 +1,23 @@
+2026-11-12 10:18:52,696 | INFO | ============================================================
+2026-11-12 10:18:52,696 | INFO | REVCOM GLOBAL SHUFFLED SPLIT
+2026-11-12 10:18:52,696 | INFO | ============================================================
+2026-11-12 10:18:52,696 | INFO | Loading original dataset.
+2026-11-12 10:19:14,675 | INFO | Dataset rows: 56068
+2026-11-12 10:19:14,762 | INFO | Unique IDs: 56068
+2026-11-12 10:19:14,768 | INFO | Projects: ['RxJava', 'ansible', 'django', 'elasticsearch', 'kafka', 'keras', 'spring-boot', 'youtube-dl']
+2026-11-12 10:19:14,768 | INFO | Creating global shuffled 70:30 split.
+2026-11-12 10:19:14,769 | INFO | Random state: 8
+2026-11-12 10:19:14,892 | INFO | Corpus/training rows: 39247
+2026-11-12 10:19:14,892 | INFO | Query/testing rows: 16821
+2026-11-12 10:19:15,599 | INFO | Manifest saved: D:\RevCom-Reproduction\data\splits\global_shuffled_split_20261112T044852Z.csv
+2026-11-12 10:19:15,599 | INFO | Summary saved: D:\RevCom-Reproduction\results\split_audit\global_shuffled_summary_20261112T044852Z.csv
+2026-11-12 10:19:15,600 | INFO | Overlap report saved: D:\RevCom-Reproduction\results\split_audit\global_shuffled_overlap_20261112T044852Z.json
+2026-11-12 10:19:15,600 | INFO | Configuration saved: D:\RevCom-Reproduction\results\split_audit\global_shuffled_config_20261112T044852Z.json
+2026-11-12 10:19:15,600 | INFO | ------------------------------------------------------------
+2026-11-12 10:19:15,600 | INFO | FINAL SPLIT SUMMARY
+2026-11-12 10:19:15,600 | INFO | ------------------------------------------------------------
+2026-11-12 10:19:15,600 | INFO | Total rows: 56068
+2026-11-12 10:19:15,600 | INFO | Corpus rows: 39247
+2026-11-12 10:19:15,611 | INFO | Query rows: 16821
+2026-11-12 10:19:15,612 | INFO | Overlapping patch groups: 2871
+2026-11-12 10:19:15,612 | INFO | Split creation completed successfully.

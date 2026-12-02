@@ -1,0 +1,15 @@
+{
+    "protocol": "official_style_global_shuffled_split",
+    "source_dataset": "D:\\RevCom-Reproduction\\data\\raw\\dataset.csv",
+    "test_size": 0.3,
+    "train_size": 0.7,
+    "shuffle": true,
+    "random_state": 8,
+    "split_scope": "all_projects_combined",
+    "stratify": null,
+    "grouping": null,
+    "timestamp_utc": "20261112T044852Z",
+    "manifest": "D:\\RevCom-Reproduction\\data\\splits\\global_shuffled_split_20261112T044852Z.csv",
+    "project_summary": "D:\\RevCom-Reproduction\\results\\split_audit\\global_shuffled_summary_20261112T044852Z.csv",
+    "patch_overlap_report": "D:\\RevCom-Reproduction\\results\\split_audit\\global_shuffled_overlap_20261112T044852Z.json"
+}

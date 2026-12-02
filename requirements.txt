@@ -1,0 +1,6 @@
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+nltk==3.10.4
+sentence-transformers==6.3.0
+pytest==9.2.0

@@ -1,0 +1,17 @@
+2026-11-12 10:39:27,258 | INFO | Loading split type: primary
+2026-11-12 10:39:27,258 | INFO | Loading source dataset.
+2026-11-12 10:40:02,207 | INFO | Data validation completed successfully.
+2026-11-12 10:40:02,225 | INFO | Corpus rows: 39247
+2026-11-12 10:40:02,226 | INFO | Query rows: 16821
+2026-11-12 10:40:02,226 | INFO | Total rows: 56068
+2026-11-12 10:40:02,226 | INFO | Project/patch groups crossing boundary: 2871
+2026-11-12 10:40:02,435 | INFO | Validation report saved: D:\RevCom-Reproduction\results\retrieval\data_loader_report_primary_20261112T051002Z.json
+2026-11-12 10:40:02,440 | INFO | ============================================================
+2026-11-12 10:40:02,440 | INFO | DATA LOADER SUMMARY
+2026-11-12 10:40:02,440 | INFO | ============================================================
+2026-11-12 10:40:02,440 | INFO | Split type: primary
+2026-11-12 10:40:02,440 | INFO | Corpus rows: 39247
+2026-11-12 10:40:02,440 | INFO | Query rows: 16821
+2026-11-12 10:40:02,440 | INFO | Total rows: 56068
+2026-11-12 10:40:02,440 | INFO | Report: D:\RevCom-Reproduction\results\retrieval\data_loader_report_primary_20261112T051002Z.json
+2026-11-12 10:40:02,440 | INFO | Status: PASS

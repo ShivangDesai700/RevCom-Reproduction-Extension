@@ -1,0 +1,70 @@
+2026-11-25 10:32:26,021 | INFO | ======================================================================
+2026-11-25 10:32:26,021 | INFO | REVCOM FULL BASELINE RETRIEVAL
+2026-11-25 10:32:26,021 | INFO | ======================================================================
+2026-11-25 10:32:26,021 | INFO | Split: secondary
+2026-11-25 10:32:26,021 | INFO | Top K: 10
+2026-11-25 10:32:26,021 | INFO | Candidate pool: 10
+2026-11-25 10:32:26,021 | INFO | Field weights: {'patch': 0.5, 'path': 0.3, 'import_tokens': 0.2}
+2026-11-25 10:32:26,021 | INFO | Verification queries: 40
+2026-11-25 10:32:26,021 | INFO | Loading dataset split.
+2026-11-25 10:32:26,021 | INFO | Loading split type: secondary
+2026-11-25 10:32:26,021 | INFO | Loading source dataset.
+2026-11-25 10:32:31,883 | INFO | Data validation completed successfully.
+2026-11-25 10:32:31,884 | INFO | Corpus rows: 39261
+2026-11-25 10:32:31,884 | INFO | Query rows: 16807
+2026-11-25 10:32:31,884 | INFO | Total rows: 56068
+2026-11-25 10:32:31,884 | INFO | Project/patch groups crossing boundary: 0
+2026-11-25 10:32:31,886 | INFO | Corpus size: 39261
+2026-11-25 10:32:31,886 | INFO | Query size: 16807
+2026-11-25 10:32:32,084 | INFO | Balanced testing mode enabled. Queries selected: 40
+2026-11-25 10:32:32,084 | INFO | Project distribution in selected queries: {'django': 5, 'kafka': 5, 'keras': 5, 'elasticsearch': 5, 'ansible': 5, 'youtube-dl': 5, 'spring-boot': 5, 'RxJava': 5}
+2026-11-25 10:32:32,084 | INFO | Unique corpus IDs: 39261
+2026-11-25 10:32:32,084 | INFO | Unique query IDs: 40
+2026-11-25 10:32:32,084 | INFO | Corpus distribution:
+2026-11-25 10:32:32,091 | INFO |   RxJava: 327
+2026-11-25 10:32:32,091 | INFO |   ansible: 11654
+2026-11-25 10:32:32,091 | INFO |   django: 9093
+2026-11-25 10:32:32,091 | INFO |   elasticsearch: 6757
+2026-11-25 10:32:32,092 | INFO |   kafka: 6629
+2026-11-25 10:32:32,092 | INFO |   keras: 1208
+2026-11-25 10:32:32,092 | INFO |   spring-boot: 640
+2026-11-25 10:32:32,092 | INFO |   youtube-dl: 2953
+2026-11-25 10:32:32,092 | INFO | Query distribution:
+2026-11-25 10:32:32,092 | INFO |   RxJava: 5
+2026-11-25 10:32:32,092 | INFO |   ansible: 5
+2026-11-25 10:32:32,092 | INFO |   django: 5
+2026-11-25 10:32:32,092 | INFO |   elasticsearch: 5
+2026-11-25 10:32:32,092 | INFO |   kafka: 5
+2026-11-25 10:32:32,092 | INFO |   keras: 5
+2026-11-25 10:32:32,092 | INFO |   spring-boot: 5
+2026-11-25 10:32:32,092 | INFO |   youtube-dl: 5
+2026-11-25 10:32:32,092 | INFO | Building project-specific indexes.
+2026-11-25 10:32:32,093 | INFO | Building index for project: RxJava | Corpus: 327
+2026-11-25 10:32:32,158 | INFO | Building index for project: ansible | Corpus: 11654
+2026-11-25 10:32:36,004 | INFO | Building index for project: django | Corpus: 9093
+2026-11-25 10:32:37,228 | INFO | Building index for project: elasticsearch | Corpus: 6757
+2026-11-25 10:32:40,184 | INFO | Building index for project: kafka | Corpus: 6629
+2026-11-25 10:32:42,945 | INFO | Building index for project: keras | Corpus: 1208
+2026-11-25 10:32:43,234 | INFO | Building index for project: spring-boot | Corpus: 640
+2026-11-25 10:32:43,350 | INFO | Building index for project: youtube-dl | Corpus: 2953
+2026-11-25 10:32:44,417 | INFO | Completed building 8 project indexes.
+2026-11-25 10:32:44,417 | INFO | Starting retrieval.
+2026-11-25 10:35:55,655 | INFO | Progress: 40/40 queries | 400 rows | elapsed 3.5 min | ETA 0.0 min
+2026-11-25 10:35:55,655 | INFO | Retrieval generation finished.
+2026-11-25 10:35:55,655 | INFO | Validating generated file.
+2026-11-25 10:35:55,682 | INFO | ======================================================================
+2026-11-25 10:35:55,686 | INFO | FULL RETRIEVAL COMPLETED SUCCESSFULLY
+2026-11-25 10:35:55,686 | INFO | ======================================================================
+2026-11-25 10:35:55,686 | INFO | Split: secondary
+2026-11-25 10:35:55,686 | INFO | Queries processed: 40
+2026-11-25 10:35:55,686 | INFO | Corpus size: 39261
+2026-11-25 10:35:55,686 | INFO | Prediction rows: 400
+2026-11-25 10:35:55,686 | INFO | Predictions/query: 10
+2026-11-25 10:35:55,686 | INFO | Field weights: {'patch': 0.5, 'path': 0.3, 'import_tokens': 0.2}
+2026-11-25 10:35:55,686 | INFO | Candidate pool: 10
+2026-11-25 10:35:55,686 | INFO | Top K: 10
+2026-11-25 10:35:55,686 | INFO | Ranking verification: PASS
+2026-11-25 10:35:55,686 | INFO | CSV validation: PASS
+2026-11-25 10:35:55,686 | INFO | Output: C:\RevCom-Reproduction\results\retrieval\full_predictions_secondary_20261125T050226Z.csv
+2026-11-25 10:35:55,686 | INFO | Elapsed time: 3.49 minutes
+2026-11-25 10:35:55,686 | INFO | Log file: C:\RevCom-Reproduction\experiments\logs\full_retrieval_secondary_20261125T050226Z.log

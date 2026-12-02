@@ -1,0 +1,84 @@
+{
+  "created_at_utc": "2026-11-18T10:03:19.466540+00:00",
+  "experiment": "revcom_evaluation",
+  "split": "primary",
+  "input_prediction_file": "C:\\RevCom-Reproduction\\results\\retrieval\\full_predictions_primary_20261118T100010Z.csv",
+  "model": {
+    "name": "stsb-roberta-large",
+    "device": "cuda",
+    "batch_size": 64
+  },
+  "evaluation": {
+    "cutoffs": [
+      1,
+      3,
+      5,
+      10
+    ],
+    "query_count": 40,
+    "metrics": [
+      {
+        "k": 1,
+        "query_count": 40,
+        "perfect_prediction_percentage": 0.0,
+        "bleu_official": 0.1547596492885151,
+        "bleu_word_tokenized": 0.04844217685446189,
+        "ss_official": 0.3087615896016359,
+        "ss_corrected": 0.30735694179311396
+      },
+      {
+        "k": 3,
+        "query_count": 40,
+        "perfect_prediction_percentage": 0.0,
+        "bleu_official": 0.1952895943341532,
+        "bleu_word_tokenized": 0.051574147448460006,
+        "ss_official": 0.40818238295614717,
+        "ss_corrected": 0.40818238295614717
+      },
+      {
+        "k": 5,
+        "query_count": 40,
+        "perfect_prediction_percentage": 0.0,
+        "bleu_official": 0.2232594742458071,
+        "bleu_word_tokenized": 0.058827393329822696,
+        "ss_official": 0.4406184576451778,
+        "ss_corrected": 0.4406184576451778
+      },
+      {
+        "k": 10,
+        "query_count": 40,
+        "perfect_prediction_percentage": 0.0,
+        "bleu_official": 0.2570019011598097,
+        "bleu_word_tokenized": 0.06500034652857348,
+        "ss_official": 0.4798981945961714,
+        "ss_corrected": 0.4798981945961714
+      }
+    ]
+  },
+  "embedding_statistics": {
+    "unique_text_count": 420,
+    "embedding_generation_seconds": 10.327
+  },
+  "embedding_cache": {
+    "model_name": "stsb-roberta-large",
+    "device": "cuda",
+    "batch_size": 64,
+    "cached_embeddings": 420,
+    "model_loaded": true
+  },
+  "timing_seconds": {
+    "total": 10.605
+  },
+  "output_files": {
+    "summary": "C:\\RevCom-Reproduction\\results\\evaluation\\primary\\evaluation_summary_20261118T100308Z.csv",
+    "per_query": "C:\\RevCom-Reproduction\\results\\evaluation\\primary\\evaluation_per_query_20261118T100308Z.csv",
+    "log": "C:\\RevCom-Reproduction\\experiments\\logs\\evaluation_primary_20261118T100308Z.log"
+  },
+  "notes": [
+    "BLEU official preserves the raw-string NLTK behavior.",
+    "Word-tokenized BLEU is diagnostic only.",
+    "Official SS preserves the exact-match early-break behavior.",
+    "Corrected SS includes exact-match candidates.",
+    "Results from this sampled validation are not comparable to the paper's full-dataset results."
+  ]
+}

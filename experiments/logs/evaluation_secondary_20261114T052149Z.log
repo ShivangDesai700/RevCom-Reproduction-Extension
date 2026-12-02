@@ -1,0 +1,38 @@
+2026-11-14 10:51:49,812 | INFO | ============================================================
+2026-11-14 10:51:49,813 | INFO | REVCOM EVALUATION
+2026-11-14 10:51:49,813 | INFO | ============================================================
+2026-11-14 10:51:49,813 | INFO | Split: secondary
+2026-11-14 10:51:49,814 | INFO | Input: D:\RevCom-Reproduction\results\retrieval\ablation\ablation_secondary_path_only_20261114T035714Z.csv
+2026-11-14 10:51:50,226 | INFO | Queries loaded: 20
+2026-11-14 10:51:50,228 | INFO | Unique comments requiring embeddings: 159
+2026-11-14 10:51:50,228 | INFO | Precomputing Sentence-BERT embeddings.
+2026-11-14 10:52:01,349 | WARNING | Could not reach the Hub ([Errno 11001] getaddrinfo failed). Using cached commit hash for 'sentence-transformers/stsb-roberta-large'.
+2026-11-14 10:52:01,349 | INFO | Loading SentenceTransformer model from sentence-transformers/stsb-roberta-large.
+2026-11-14 10:52:16,711 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 10:52:16,711 | WARNING | Retrying in 1s [Retry 1/5].
+2026-11-14 10:52:28,811 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 10:52:28,811 | WARNING | Retrying in 2s [Retry 2/5].
+2026-11-14 10:52:30,818 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 10:52:30,818 | WARNING | Retrying in 4s [Retry 3/5].
+2026-11-14 10:52:45,900 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 10:52:45,900 | WARNING | Retrying in 8s [Retry 4/5].
+2026-11-14 10:53:04,981 | WARNING | '[Errno 11001] getaddrinfo failed' thrown while requesting GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates
+2026-11-14 10:53:04,981 | WARNING | Retrying in 8s [Retry 5/5].
+2026-11-14 10:53:14,912 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-14 10:53:15,239 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-14 10:53:59,800 | INFO | Embedding generation completed in 129.57 seconds.
+2026-11-14 10:53:59,991 | INFO | Evaluated 5/20 queries.
+2026-11-14 10:54:00,085 | INFO | Evaluated 10/20 queries.
+2026-11-14 10:54:00,156 | INFO | Evaluated 15/20 queries.
+2026-11-14 10:54:00,213 | INFO | Evaluated 20/20 queries.
+2026-11-14 10:54:00,710 | INFO | ============================================================
+2026-11-14 10:54:00,710 | INFO | EVALUATION RESULTS
+2026-11-14 10:54:00,710 | INFO | ============================================================
+2026-11-14 10:54:00,710 | INFO | Top-1 | PP: 0.00% | BLEU: 0.0784 | SS official: 0.2922 | SS corrected: 0.2922
+2026-11-14 10:54:00,710 | INFO | Top-3 | PP: 0.00% | BLEU: 0.1296 | SS official: 0.3704 | SS corrected: 0.3704
+2026-11-14 10:54:00,710 | INFO | Top-5 | PP: 0.00% | BLEU: 0.1551 | SS official: 0.4253 | SS corrected: 0.4253
+2026-11-14 10:54:00,710 | INFO | Top-10 | PP: 0.00% | BLEU: 0.1901 | SS official: 0.4606 | SS corrected: 0.4606
+2026-11-14 10:54:00,710 | INFO | Summary: D:\RevCom-Reproduction\results\evaluation\secondary\evaluation_summary_20261114T052149Z.csv
+2026-11-14 10:54:00,710 | INFO | Per-query results: D:\RevCom-Reproduction\results\evaluation\secondary\evaluation_per_query_20261114T052149Z.csv
+2026-11-14 10:54:00,710 | INFO | JSON report: D:\RevCom-Reproduction\results\evaluation\secondary\evaluation_report_20261114T052149Z.json
+2026-11-14 10:54:00,710 | INFO | Evaluation completed in 130.90 seconds.

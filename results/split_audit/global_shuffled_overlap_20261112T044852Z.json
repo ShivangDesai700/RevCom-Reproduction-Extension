@@ -1,0 +1,32 @@
+{
+    "protocol": "global_shuffled_row_level",
+    "global_overlapping_patch_groups": 2871,
+    "global_patch_overlap_expected": true,
+    "project_wise_overlap": {
+        "RxJava": {
+            "overlapping_patch_groups": 36
+        },
+        "ansible": {
+            "overlapping_patch_groups": 825
+        },
+        "django": {
+            "overlapping_patch_groups": 679
+        },
+        "elasticsearch": {
+            "overlapping_patch_groups": 488
+        },
+        "kafka": {
+            "overlapping_patch_groups": 527
+        },
+        "keras": {
+            "overlapping_patch_groups": 81
+        },
+        "spring-boot": {
+            "overlapping_patch_groups": 57
+        },
+        "youtube-dl": {
+            "overlapping_patch_groups": 178
+        }
+    },
+    "note": "Patch overlap is measured and reported, not treated as a failure. This is a row-level shuffled split."
+}

@@ -1,0 +1,4 @@
+2026-11-01 01:53:18,816 | INFO | Data loader validation completed successfully.
+2026-11-01 01:53:18,816 | INFO | Corpus rows: 39261
+2026-11-01 01:53:18,816 | INFO | Query rows: 16807
+2026-11-01 01:53:18,816 | INFO | Report saved to: D:\RevCom-Reproduction\results\retrieval\data_loader_report_20261031T202318Z.json

@@ -1,0 +1,236 @@
+2026-11-25 10:47:04,030 | INFO | ======================================================================
+2026-11-25 10:47:04,030 | INFO | REVCOM FULL BASELINE RETRIEVAL
+2026-11-25 10:47:04,030 | INFO | ======================================================================
+2026-11-25 10:47:04,030 | INFO | Split: secondary
+2026-11-25 10:47:04,030 | INFO | Top K: 10
+2026-11-25 10:47:04,030 | INFO | Candidate pool: 10
+2026-11-25 10:47:04,030 | INFO | Field weights: {'patch': 0.5, 'path': 0.3, 'import_tokens': 0.2}
+2026-11-25 10:47:04,030 | INFO | Verification queries: 20
+2026-11-25 10:47:04,030 | INFO | Loading dataset split.
+2026-11-25 10:47:04,030 | INFO | Loading split type: secondary
+2026-11-25 10:47:04,030 | INFO | Loading source dataset.
+2026-11-25 10:47:10,920 | INFO | Data validation completed successfully.
+2026-11-25 10:47:10,920 | INFO | Corpus rows: 39261
+2026-11-25 10:47:10,920 | INFO | Query rows: 16807
+2026-11-25 10:47:10,922 | INFO | Total rows: 56068
+2026-11-25 10:47:10,922 | INFO | Project/patch groups crossing boundary: 0
+2026-11-25 10:47:10,932 | INFO | Corpus size: 39261
+2026-11-25 10:47:10,934 | INFO | Query size: 16807
+2026-11-25 10:47:11,269 | INFO | Unique corpus IDs: 39261
+2026-11-25 10:47:11,270 | INFO | Unique query IDs: 16807
+2026-11-25 10:47:11,270 | INFO | Corpus distribution:
+2026-11-25 10:47:11,270 | INFO |   RxJava: 327
+2026-11-25 10:47:11,270 | INFO |   ansible: 11654
+2026-11-25 10:47:11,270 | INFO |   django: 9093
+2026-11-25 10:47:11,270 | INFO |   elasticsearch: 6757
+2026-11-25 10:47:11,270 | INFO |   kafka: 6629
+2026-11-25 10:47:11,270 | INFO |   keras: 1208
+2026-11-25 10:47:11,270 | INFO |   spring-boot: 640
+2026-11-25 10:47:11,270 | INFO |   youtube-dl: 2953
+2026-11-25 10:47:11,270 | INFO | Query distribution:
+2026-11-25 10:47:11,270 | INFO |   RxJava: 148
+2026-11-25 10:47:11,270 | INFO |   ansible: 4954
+2026-11-25 10:47:11,270 | INFO |   django: 3928
+2026-11-25 10:47:11,270 | INFO |   elasticsearch: 2925
+2026-11-25 10:47:11,270 | INFO |   kafka: 2808
+2026-11-25 10:47:11,270 | INFO |   keras: 521
+2026-11-25 10:47:11,270 | INFO |   spring-boot: 294
+2026-11-25 10:47:11,270 | INFO |   youtube-dl: 1229
+2026-11-25 10:47:11,270 | INFO | Building project-specific indexes.
+2026-11-25 10:47:11,280 | INFO | Building index for project: RxJava | Corpus: 327
+2026-11-25 10:47:11,391 | INFO | Building index for project: ansible | Corpus: 11654
+2026-11-25 10:47:18,022 | INFO | Building index for project: django | Corpus: 9093
+2026-11-25 10:47:19,660 | INFO | Building index for project: elasticsearch | Corpus: 6757
+2026-11-25 10:47:22,422 | INFO | Building index for project: kafka | Corpus: 6629
+2026-11-25 10:47:25,131 | INFO | Building index for project: keras | Corpus: 1208
+2026-11-25 10:47:25,425 | INFO | Building index for project: spring-boot | Corpus: 640
+2026-11-25 10:47:25,545 | INFO | Building index for project: youtube-dl | Corpus: 2953
+2026-11-25 10:47:26,585 | INFO | Completed building 8 project indexes.
+2026-11-25 10:47:26,586 | INFO | Starting retrieval.
+2026-11-25 10:55:22,352 | INFO | Progress: 100/16807 queries | 1000 rows | elapsed 8.3 min | ETA 1387.5 min
+2026-11-25 11:06:06,550 | INFO | Progress: 200/16807 queries | 2000 rows | elapsed 19.0 min | ETA 1581.1 min
+2026-11-25 11:30:06,094 | INFO | Progress: 300/16807 queries | 3000 rows | elapsed 43.0 min | ETA 2367.8 min
+2026-11-25 11:48:27,274 | INFO | Progress: 400/16807 queries | 4000 rows | elapsed 61.4 min | ETA 2517.9 min
+2026-11-25 11:59:39,904 | INFO | Progress: 500/16807 queries | 5000 rows | elapsed 72.6 min | ETA 2367.7 min
+2026-11-25 12:09:28,048 | INFO | Progress: 600/16807 queries | 6000 rows | elapsed 82.4 min | ETA 2225.7 min
+2026-11-25 12:29:16,894 | INFO | Progress: 700/16807 queries | 7000 rows | elapsed 102.2 min | ETA 2351.9 min
+2026-11-25 12:38:42,684 | INFO | Progress: 800/16807 queries | 8000 rows | elapsed 111.6 min | ETA 2233.8 min
+2026-11-25 12:43:15,558 | INFO | Progress: 900/16807 queries | 9000 rows | elapsed 116.2 min | ETA 2053.6 min
+2026-11-25 12:52:17,235 | INFO | Progress: 1000/16807 queries | 10000 rows | elapsed 125.2 min | ETA 1979.3 min
+2026-11-25 13:02:01,900 | INFO | Progress: 1100/16807 queries | 11000 rows | elapsed 135.0 min | ETA 1927.1 min
+2026-11-25 13:22:57,541 | INFO | Progress: 1200/16807 queries | 12000 rows | elapsed 155.9 min | ETA 2027.5 min
+2026-11-25 13:29:27,613 | INFO | Progress: 1300/16807 queries | 13000 rows | elapsed 162.4 min | ETA 1937.1 min
+2026-11-25 13:35:06,590 | INFO | Progress: 1400/16807 queries | 14000 rows | elapsed 168.0 min | ETA 1849.3 min
+2026-11-25 13:50:22,054 | INFO | Progress: 1500/16807 queries | 15000 rows | elapsed 183.3 min | ETA 1870.5 min
+2026-11-25 14:00:26,548 | INFO | Progress: 1600/16807 queries | 16000 rows | elapsed 193.4 min | ETA 1837.9 min
+2026-11-25 14:08:42,510 | INFO | Progress: 1700/16807 queries | 17000 rows | elapsed 201.6 min | ETA 1791.8 min
+2026-11-25 14:17:34,273 | INFO | Progress: 1800/16807 queries | 18000 rows | elapsed 210.5 min | ETA 1755.0 min
+2026-11-25 14:24:03,230 | INFO | Progress: 1900/16807 queries | 19000 rows | elapsed 217.0 min | ETA 1702.4 min
+2026-11-25 14:40:14,461 | INFO | Progress: 2000/16807 queries | 20000 rows | elapsed 233.2 min | ETA 1726.3 min
+2026-11-25 14:46:29,716 | INFO | Progress: 2100/16807 queries | 21000 rows | elapsed 239.4 min | ETA 1676.8 min
+2026-11-25 14:57:37,880 | INFO | Progress: 2200/16807 queries | 22000 rows | elapsed 250.6 min | ETA 1663.6 min
+2026-11-25 15:05:59,816 | INFO | Progress: 2300/16807 queries | 23000 rows | elapsed 258.9 min | ETA 1633.1 min
+2026-11-25 15:20:32,100 | INFO | Progress: 2400/16807 queries | 24000 rows | elapsed 273.5 min | ETA 1641.6 min
+2026-11-25 15:39:37,303 | INFO | Progress: 2500/16807 queries | 25000 rows | elapsed 292.5 min | ETA 1674.2 min
+2026-11-25 15:44:15,329 | INFO | Progress: 2600/16807 queries | 26000 rows | elapsed 297.2 min | ETA 1623.9 min
+2026-11-25 15:48:24,896 | INFO | Progress: 2700/16807 queries | 27000 rows | elapsed 301.3 min | ETA 1574.5 min
+2026-11-25 15:54:00,922 | INFO | Progress: 2800/16807 queries | 28000 rows | elapsed 306.9 min | ETA 1535.5 min
+2026-11-25 16:01:29,319 | INFO | Progress: 2900/16807 queries | 29000 rows | elapsed 314.4 min | ETA 1507.8 min
+2026-11-25 16:07:42,911 | INFO | Progress: 3000/16807 queries | 30000 rows | elapsed 320.6 min | ETA 1475.7 min
+2026-11-25 16:14:37,313 | INFO | Progress: 3100/16807 queries | 31000 rows | elapsed 327.5 min | ETA 1448.3 min
+2026-11-25 16:27:31,990 | INFO | Progress: 3200/16807 queries | 32000 rows | elapsed 340.5 min | ETA 1447.7 min
+2026-11-25 16:32:57,739 | INFO | Progress: 3300/16807 queries | 33000 rows | elapsed 345.9 min | ETA 1415.7 min
+2026-11-25 16:38:31,655 | INFO | Progress: 3400/16807 queries | 34000 rows | elapsed 351.5 min | ETA 1385.9 min
+2026-11-25 16:44:27,454 | INFO | Progress: 3500/16807 queries | 35000 rows | elapsed 357.4 min | ETA 1358.8 min
+2026-11-25 16:52:14,506 | INFO | Progress: 3600/16807 queries | 36000 rows | elapsed 365.2 min | ETA 1339.7 min
+2026-11-25 16:57:25,825 | INFO | Progress: 3700/16807 queries | 37000 rows | elapsed 370.4 min | ETA 1312.0 min
+2026-11-25 17:05:27,722 | INFO | Progress: 3800/16807 queries | 38000 rows | elapsed 378.4 min | ETA 1295.2 min
+2026-11-25 17:10:17,499 | INFO | Progress: 3900/16807 queries | 39000 rows | elapsed 383.2 min | ETA 1268.2 min
+2026-11-25 17:22:54,559 | INFO | Progress: 4000/16807 queries | 40000 rows | elapsed 395.8 min | ETA 1267.4 min
+2026-11-25 17:39:40,288 | INFO | Progress: 4100/16807 queries | 41000 rows | elapsed 412.6 min | ETA 1278.7 min
+2026-11-25 17:44:31,544 | INFO | Progress: 4200/16807 queries | 42000 rows | elapsed 417.4 min | ETA 1253.0 min
+2026-11-25 17:48:13,916 | INFO | Progress: 4300/16807 queries | 43000 rows | elapsed 421.2 min | ETA 1225.0 min
+2026-11-25 17:56:07,480 | INFO | Progress: 4400/16807 queries | 44000 rows | elapsed 429.0 min | ETA 1209.8 min
+2026-11-25 18:03:56,811 | INFO | Progress: 4500/16807 queries | 45000 rows | elapsed 436.9 min | ETA 1194.8 min
+2026-11-25 18:09:44,008 | INFO | Progress: 4600/16807 queries | 46000 rows | elapsed 442.7 min | ETA 1174.7 min
+2026-11-25 18:12:06,673 | INFO | Progress: 4700/16807 queries | 47000 rows | elapsed 445.0 min | ETA 1146.4 min
+2026-11-25 18:16:48,195 | INFO | Progress: 4800/16807 queries | 48000 rows | elapsed 449.7 min | ETA 1125.0 min
+2026-11-25 18:19:07,404 | INFO | Progress: 4900/16807 queries | 49000 rows | elapsed 452.0 min | ETA 1098.5 min
+2026-11-25 18:21:22,216 | INFO | Progress: 5000/16807 queries | 50000 rows | elapsed 454.3 min | ETA 1072.8 min
+2026-11-25 18:22:44,502 | INFO | Progress: 5100/16807 queries | 51000 rows | elapsed 455.7 min | ETA 1046.0 min
+2026-11-25 18:24:17,333 | INFO | Progress: 5200/16807 queries | 52000 rows | elapsed 457.2 min | ETA 1020.5 min
+2026-11-25 18:28:58,648 | INFO | Progress: 5300/16807 queries | 53000 rows | elapsed 461.9 min | ETA 1002.8 min
+2026-11-25 18:30:35,270 | INFO | Progress: 5400/16807 queries | 54000 rows | elapsed 463.5 min | ETA 979.1 min
+2026-11-25 18:32:33,160 | INFO | Progress: 5500/16807 queries | 55000 rows | elapsed 465.5 min | ETA 956.9 min
+2026-11-25 18:34:40,984 | INFO | Progress: 5600/16807 queries | 56000 rows | elapsed 467.6 min | ETA 935.8 min
+2026-11-25 18:36:10,970 | INFO | Progress: 5700/16807 queries | 57000 rows | elapsed 469.1 min | ETA 914.1 min
+2026-11-25 18:37:55,470 | INFO | Progress: 5800/16807 queries | 58000 rows | elapsed 470.8 min | ETA 893.6 min
+2026-11-25 18:39:19,448 | INFO | Progress: 5900/16807 queries | 59000 rows | elapsed 472.2 min | ETA 873.0 min
+2026-11-25 18:40:39,975 | INFO | Progress: 6000/16807 queries | 60000 rows | elapsed 473.6 min | ETA 853.0 min
+2026-11-25 18:42:06,186 | INFO | Progress: 6100/16807 queries | 61000 rows | elapsed 475.0 min | ETA 833.8 min
+2026-11-25 18:44:36,901 | INFO | Progress: 6200/16807 queries | 62000 rows | elapsed 477.5 min | ETA 817.0 min
+2026-11-25 18:46:18,576 | INFO | Progress: 6300/16807 queries | 63000 rows | elapsed 479.2 min | ETA 799.3 min
+2026-11-25 18:47:47,690 | INFO | Progress: 6400/16807 queries | 64000 rows | elapsed 480.7 min | ETA 781.7 min
+2026-11-25 18:49:02,601 | INFO | Progress: 6500/16807 queries | 65000 rows | elapsed 482.0 min | ETA 764.2 min
+2026-11-25 18:53:13,452 | INFO | Progress: 6600/16807 queries | 66000 rows | elapsed 486.1 min | ETA 751.8 min
+2026-11-25 18:55:02,228 | INFO | Progress: 6700/16807 queries | 67000 rows | elapsed 488.0 min | ETA 736.1 min
+2026-11-25 18:56:22,088 | INFO | Progress: 6800/16807 queries | 68000 rows | elapsed 489.3 min | ETA 720.0 min
+2026-11-25 18:58:10,868 | INFO | Progress: 6900/16807 queries | 69000 rows | elapsed 491.1 min | ETA 705.1 min
+2026-11-25 19:00:30,189 | INFO | Progress: 7000/16807 queries | 70000 rows | elapsed 493.4 min | ETA 691.3 min
+2026-11-25 19:02:11,130 | INFO | Progress: 7100/16807 queries | 71000 rows | elapsed 495.1 min | ETA 676.9 min
+2026-11-25 19:04:36,116 | INFO | Progress: 7200/16807 queries | 72000 rows | elapsed 497.5 min | ETA 663.8 min
+2026-11-25 19:06:40,347 | INFO | Progress: 7300/16807 queries | 73000 rows | elapsed 499.6 min | ETA 650.6 min
+2026-11-25 19:08:25,968 | INFO | Progress: 7400/16807 queries | 74000 rows | elapsed 501.4 min | ETA 637.3 min
+2026-11-25 19:10:32,423 | INFO | Progress: 7500/16807 queries | 75000 rows | elapsed 503.5 min | ETA 624.8 min
+2026-11-25 19:12:19,391 | INFO | Progress: 7600/16807 queries | 76000 rows | elapsed 505.2 min | ETA 612.1 min
+2026-11-25 19:14:32,781 | INFO | Progress: 7700/16807 queries | 77000 rows | elapsed 507.5 min | ETA 600.2 min
+2026-11-25 19:17:37,235 | INFO | Progress: 7800/16807 queries | 78000 rows | elapsed 510.5 min | ETA 589.5 min
+2026-11-25 19:19:11,498 | INFO | Progress: 7900/16807 queries | 79000 rows | elapsed 512.1 min | ETA 577.4 min
+2026-11-25 19:20:59,043 | INFO | Progress: 8000/16807 queries | 80000 rows | elapsed 513.9 min | ETA 565.7 min
+2026-11-25 19:22:43,448 | INFO | Progress: 8100/16807 queries | 81000 rows | elapsed 515.6 min | ETA 554.3 min
+2026-11-25 19:24:36,183 | INFO | Progress: 8200/16807 queries | 82000 rows | elapsed 517.5 min | ETA 543.2 min
+2026-11-25 19:25:56,255 | INFO | Progress: 8300/16807 queries | 83000 rows | elapsed 518.9 min | ETA 531.8 min
+2026-11-25 19:29:11,164 | INFO | Progress: 8400/16807 queries | 84000 rows | elapsed 522.1 min | ETA 522.5 min
+2026-11-25 19:31:08,780 | INFO | Progress: 8500/16807 queries | 85000 rows | elapsed 524.1 min | ETA 512.2 min
+2026-11-25 19:33:00,455 | INFO | Progress: 8600/16807 queries | 86000 rows | elapsed 525.9 min | ETA 501.9 min
+2026-11-25 19:36:33,357 | INFO | Progress: 8700/16807 queries | 87000 rows | elapsed 529.5 min | ETA 493.4 min
+2026-11-25 19:38:41,686 | INFO | Progress: 8800/16807 queries | 88000 rows | elapsed 531.6 min | ETA 483.7 min
+2026-11-25 19:41:05,987 | INFO | Progress: 8900/16807 queries | 89000 rows | elapsed 534.0 min | ETA 474.4 min
+2026-11-25 19:44:48,278 | INFO | Progress: 9000/16807 queries | 90000 rows | elapsed 537.7 min | ETA 466.4 min
+2026-11-25 19:49:45,869 | INFO | Progress: 9100/16807 queries | 91000 rows | elapsed 542.7 min | ETA 459.6 min
+2026-11-25 19:53:13,850 | INFO | Progress: 9200/16807 queries | 92000 rows | elapsed 546.2 min | ETA 451.6 min
+2026-11-25 19:56:49,410 | INFO | Progress: 9300/16807 queries | 93000 rows | elapsed 549.7 min | ETA 443.8 min
+2026-11-25 19:59:18,181 | INFO | Progress: 9400/16807 queries | 94000 rows | elapsed 552.2 min | ETA 435.1 min
+2026-11-25 20:02:12,853 | INFO | Progress: 9500/16807 queries | 95000 rows | elapsed 555.1 min | ETA 427.0 min
+2026-11-25 20:05:08,103 | INFO | Progress: 9600/16807 queries | 96000 rows | elapsed 558.1 min | ETA 418.9 min
+2026-11-25 20:07:26,309 | INFO | Progress: 9700/16807 queries | 97000 rows | elapsed 560.4 min | ETA 410.6 min
+2026-11-25 20:10:28,324 | INFO | Progress: 9800/16807 queries | 98000 rows | elapsed 563.4 min | ETA 402.8 min
+2026-11-25 20:14:17,277 | INFO | Progress: 9900/16807 queries | 99000 rows | elapsed 567.2 min | ETA 395.7 min
+2026-11-25 20:17:15,160 | INFO | Progress: 10000/16807 queries | 100000 rows | elapsed 570.2 min | ETA 388.1 min
+2026-11-25 20:19:14,026 | INFO | Progress: 10100/16807 queries | 101000 rows | elapsed 572.2 min | ETA 379.9 min
+2026-11-25 20:22:14,018 | INFO | Progress: 10200/16807 queries | 102000 rows | elapsed 575.2 min | ETA 372.6 min
+2026-11-25 20:25:01,817 | INFO | Progress: 10300/16807 queries | 103000 rows | elapsed 578.0 min | ETA 365.1 min
+2026-11-25 20:28:38,258 | INFO | Progress: 10400/16807 queries | 104000 rows | elapsed 581.6 min | ETA 358.3 min
+2026-11-25 20:31:07,029 | INFO | Progress: 10500/16807 queries | 105000 rows | elapsed 584.0 min | ETA 350.8 min
+2026-11-25 20:33:25,049 | INFO | Progress: 10600/16807 queries | 106000 rows | elapsed 586.3 min | ETA 343.3 min
+2026-11-25 20:36:31,380 | INFO | Progress: 10700/16807 queries | 107000 rows | elapsed 589.4 min | ETA 336.4 min
+2026-11-25 20:39:30,751 | INFO | Progress: 10800/16807 queries | 108000 rows | elapsed 592.4 min | ETA 329.5 min
+2026-11-25 20:43:24,586 | INFO | Progress: 10900/16807 queries | 109000 rows | elapsed 596.3 min | ETA 323.2 min
+2026-11-25 20:45:58,433 | INFO | Progress: 11000/16807 queries | 110000 rows | elapsed 598.9 min | ETA 316.2 min
+2026-11-25 20:48:27,244 | INFO | Progress: 11100/16807 queries | 111000 rows | elapsed 601.4 min | ETA 309.2 min
+2026-11-25 20:50:33,864 | INFO | Progress: 11200/16807 queries | 112000 rows | elapsed 603.5 min | ETA 302.1 min
+2026-11-25 20:52:53,586 | INFO | Progress: 11300/16807 queries | 113000 rows | elapsed 605.8 min | ETA 295.2 min
+2026-11-25 20:56:18,126 | INFO | Progress: 11400/16807 queries | 114000 rows | elapsed 609.2 min | ETA 289.0 min
+2026-11-25 21:00:02,858 | INFO | Progress: 11500/16807 queries | 115000 rows | elapsed 613.0 min | ETA 282.9 min
+2026-11-25 21:03:48,205 | INFO | Progress: 11600/16807 queries | 116000 rows | elapsed 616.7 min | ETA 276.8 min
+2026-11-25 21:06:15,239 | INFO | Progress: 11700/16807 queries | 117000 rows | elapsed 619.2 min | ETA 270.3 min
+2026-11-25 21:07:59,369 | INFO | Progress: 11800/16807 queries | 118000 rows | elapsed 620.9 min | ETA 263.5 min
+2026-11-25 21:12:35,124 | INFO | Progress: 11900/16807 queries | 119000 rows | elapsed 625.5 min | ETA 257.9 min
+2026-11-25 21:14:44,521 | INFO | Progress: 12000/16807 queries | 120000 rows | elapsed 627.7 min | ETA 251.4 min
+2026-11-25 21:16:41,574 | INFO | Progress: 12100/16807 queries | 121000 rows | elapsed 629.6 min | ETA 244.9 min
+2026-11-25 21:19:42,432 | INFO | Progress: 12200/16807 queries | 122000 rows | elapsed 632.6 min | ETA 238.9 min
+2026-11-25 21:22:31,253 | INFO | Progress: 12300/16807 queries | 123000 rows | elapsed 635.4 min | ETA 232.8 min
+2026-11-25 21:23:48,673 | INFO | Progress: 12400/16807 queries | 124000 rows | elapsed 636.7 min | ETA 226.3 min
+2026-11-25 21:26:32,873 | INFO | Progress: 12500/16807 queries | 125000 rows | elapsed 639.5 min | ETA 220.3 min
+2026-11-25 21:29:25,881 | INFO | Progress: 12600/16807 queries | 126000 rows | elapsed 642.4 min | ETA 214.5 min
+2026-11-25 21:31:53,975 | INFO | Progress: 12700/16807 queries | 127000 rows | elapsed 644.8 min | ETA 208.5 min
+2026-11-25 21:35:50,506 | INFO | Progress: 12800/16807 queries | 128000 rows | elapsed 648.8 min | ETA 203.1 min
+2026-11-25 21:38:34,742 | INFO | Progress: 12900/16807 queries | 129000 rows | elapsed 651.5 min | ETA 197.3 min
+2026-11-25 21:42:40,103 | INFO | Progress: 13000/16807 queries | 130000 rows | elapsed 655.6 min | ETA 192.0 min
+2026-11-25 21:45:21,979 | INFO | Progress: 13100/16807 queries | 131000 rows | elapsed 658.3 min | ETA 186.3 min
+2026-11-25 21:47:22,319 | INFO | Progress: 13200/16807 queries | 132000 rows | elapsed 660.3 min | ETA 180.4 min
+2026-11-25 21:49:52,606 | INFO | Progress: 13300/16807 queries | 133000 rows | elapsed 662.8 min | ETA 174.8 min
+2026-11-25 21:52:06,541 | INFO | Progress: 13400/16807 queries | 134000 rows | elapsed 665.0 min | ETA 169.1 min
+2026-11-25 21:57:21,197 | INFO | Progress: 13500/16807 queries | 135000 rows | elapsed 670.3 min | ETA 164.2 min
+2026-11-25 22:02:21,954 | INFO | Progress: 13600/16807 queries | 136000 rows | elapsed 675.3 min | ETA 159.2 min
+2026-11-25 22:04:58,319 | INFO | Progress: 13700/16807 queries | 137000 rows | elapsed 677.9 min | ETA 153.7 min
+2026-11-25 22:07:09,487 | INFO | Progress: 13800/16807 queries | 138000 rows | elapsed 680.1 min | ETA 148.2 min
+2026-11-25 22:11:22,537 | INFO | Progress: 13900/16807 queries | 139000 rows | elapsed 684.3 min | ETA 143.1 min
+2026-11-25 22:13:41,106 | INFO | Progress: 14000/16807 queries | 140000 rows | elapsed 686.6 min | ETA 137.7 min
+2026-11-25 22:21:14,709 | INFO | Progress: 14100/16807 queries | 141000 rows | elapsed 694.2 min | ETA 133.3 min
+2026-11-25 22:23:17,710 | INFO | Progress: 14200/16807 queries | 142000 rows | elapsed 696.2 min | ETA 127.8 min
+2026-11-25 22:27:01,381 | INFO | Progress: 14300/16807 queries | 143000 rows | elapsed 699.9 min | ETA 122.7 min
+2026-11-25 22:30:47,141 | INFO | Progress: 14400/16807 queries | 144000 rows | elapsed 703.7 min | ETA 117.6 min
+2026-11-25 22:33:09,317 | INFO | Progress: 14500/16807 queries | 145000 rows | elapsed 706.1 min | ETA 112.3 min
+2026-11-25 22:37:10,073 | INFO | Progress: 14600/16807 queries | 146000 rows | elapsed 710.1 min | ETA 107.3 min
+2026-11-25 22:38:02,605 | INFO | Progress: 14700/16807 queries | 147000 rows | elapsed 711.0 min | ETA 101.9 min
+2026-11-25 22:38:21,809 | INFO | Progress: 14800/16807 queries | 148000 rows | elapsed 711.3 min | ETA 96.5 min
+2026-11-25 22:38:52,604 | INFO | Progress: 14900/16807 queries | 149000 rows | elapsed 711.8 min | ETA 91.1 min
+2026-11-25 22:39:15,094 | INFO | Progress: 15000/16807 queries | 150000 rows | elapsed 712.2 min | ETA 85.8 min
+2026-11-25 22:39:29,369 | INFO | Progress: 15100/16807 queries | 151000 rows | elapsed 712.4 min | ETA 80.5 min
+2026-11-25 22:40:00,114 | INFO | Progress: 15200/16807 queries | 152000 rows | elapsed 712.9 min | ETA 75.4 min
+2026-11-25 22:40:12,564 | INFO | Progress: 15300/16807 queries | 153000 rows | elapsed 713.1 min | ETA 70.2 min
+2026-11-25 22:40:18,914 | INFO | Progress: 15400/16807 queries | 154000 rows | elapsed 713.2 min | ETA 65.2 min
+2026-11-25 22:40:31,839 | INFO | Progress: 15500/16807 queries | 155000 rows | elapsed 713.4 min | ETA 60.2 min
+2026-11-25 22:40:45,769 | INFO | Progress: 15600/16807 queries | 156000 rows | elapsed 713.7 min | ETA 55.2 min
+2026-11-25 22:42:12,410 | INFO | Progress: 15700/16807 queries | 157000 rows | elapsed 715.1 min | ETA 50.4 min
+2026-11-25 22:43:37,219 | INFO | Progress: 15800/16807 queries | 158000 rows | elapsed 716.5 min | ETA 45.7 min
+2026-11-25 22:45:10,580 | INFO | Progress: 15900/16807 queries | 159000 rows | elapsed 718.1 min | ETA 41.0 min
+2026-11-25 22:46:43,018 | INFO | Progress: 16000/16807 queries | 160000 rows | elapsed 719.6 min | ETA 36.3 min
+2026-11-25 22:48:15,106 | INFO | Progress: 16100/16807 queries | 161000 rows | elapsed 721.2 min | ETA 31.7 min
+2026-11-25 22:50:32,462 | INFO | Progress: 16200/16807 queries | 162000 rows | elapsed 723.5 min | ETA 27.1 min
+2026-11-25 22:51:58,813 | INFO | Progress: 16300/16807 queries | 163000 rows | elapsed 724.9 min | ETA 22.5 min
+2026-11-25 22:53:37,178 | INFO | Progress: 16400/16807 queries | 164000 rows | elapsed 726.5 min | ETA 18.0 min
+2026-11-25 22:55:09,841 | INFO | Progress: 16500/16807 queries | 165000 rows | elapsed 728.1 min | ETA 13.5 min
+2026-11-25 22:56:45,881 | INFO | Progress: 16600/16807 queries | 166000 rows | elapsed 729.7 min | ETA 9.1 min
+2026-11-25 22:58:23,883 | INFO | Progress: 16700/16807 queries | 167000 rows | elapsed 731.3 min | ETA 4.7 min
+2026-11-25 23:00:57,310 | INFO | Progress: 16800/16807 queries | 168000 rows | elapsed 733.9 min | ETA 0.3 min
+2026-11-25 23:01:06,325 | INFO | Progress: 16807/16807 queries | 168070 rows | elapsed 734.0 min | ETA 0.0 min
+2026-11-25 23:01:06,325 | INFO | Retrieval generation finished.
+2026-11-25 23:01:06,325 | INFO | Validating generated file.
+2026-11-25 23:01:06,872 | INFO | ======================================================================
+2026-11-25 23:01:06,872 | INFO | FULL RETRIEVAL COMPLETED SUCCESSFULLY
+2026-11-25 23:01:06,872 | INFO | ======================================================================
+2026-11-25 23:01:06,872 | INFO | Split: secondary
+2026-11-25 23:01:06,872 | INFO | Queries processed: 16807
+2026-11-25 23:01:06,872 | INFO | Corpus size: 39261
+2026-11-25 23:01:06,872 | INFO | Prediction rows: 168070
+2026-11-25 23:01:06,872 | INFO | Predictions/query: 10
+2026-11-25 23:01:06,872 | INFO | Field weights: {'patch': 0.5, 'path': 0.3, 'import_tokens': 0.2}
+2026-11-25 23:01:06,872 | INFO | Candidate pool: 10
+2026-11-25 23:01:06,872 | INFO | Top K: 10
+2026-11-25 23:01:06,872 | INFO | Ranking verification: PASS
+2026-11-25 23:01:06,872 | INFO | CSV validation: PASS
+2026-11-25 23:01:06,872 | INFO | Output: C:\RevCom-Reproduction\results\retrieval\full_predictions_secondary_20261125T051704Z.csv
+2026-11-25 23:01:06,872 | INFO | Elapsed time: 734.03 minutes
+2026-11-25 23:01:06,872 | INFO | Log file: C:\RevCom-Reproduction\experiments\logs\full_retrieval_secondary_20261125T051704Z.log

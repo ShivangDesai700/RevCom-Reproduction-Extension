@@ -1,0 +1,56 @@
+2026-11-12 13:17:27,435 | INFO | ============================================================
+2026-11-12 13:17:27,435 | INFO | REVCOM EVALUATION
+2026-11-12 13:17:27,435 | INFO | ============================================================
+2026-11-12 13:17:27,435 | INFO | Split: primary
+2026-11-12 13:17:27,435 | INFO | Input: D:\RevCom-Reproduction\results\retrieval\small_validation_predictions_primary_20261112T051809Z.csv
+2026-11-12 13:17:28,048 | INFO | Queries loaded: 20
+2026-11-12 13:17:28,048 | INFO | Unique comments requiring embeddings: 155
+2026-11-12 13:17:28,048 | INFO | Precomputing Sentence-BERT embeddings.
+2026-11-12 13:17:28,499 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large "HTTP/1.1 200 OK"
+2026-11-12 13:17:28,522 | INFO | Loading SentenceTransformer model from sentence-transformers/stsb-roberta-large.
+2026-11-12 13:17:29,360 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/model.safetensors "HTTP/1.1 302 Found"
+2026-11-12 13:17:29,375 | WARNING | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-12 13:17:30,241 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/xet-read-token/796387975f5090fecdb2a99a4864fc9e9041ca0c "HTTP/1.1 200 OK"
+2026-11-12 13:21:55,139 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/processor_config.json "HTTP/1.1 404 Not Found"
+2026-11-12 13:21:55,719 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-11-12 13:21:55,952 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-11-12 13:21:56,216 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-12 13:21:56,270 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/tokenizer_config.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Ftokenizer_config.json=&etag=%22984beb72004d5ec8cbdec211cd04ccf07ce9f8e3%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:56,334 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/tokenizer_config.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Ftokenizer_config.json=&etag=%22984beb72004d5ec8cbdec211cd04ccf07ce9f8e3%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:56,696 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-12 13:21:56,993 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/stsb-roberta-large/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-12 13:21:57,270 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/vocab.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-12 13:21:57,331 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/vocab.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Fvocab.json=&etag=%224ebe4bb3f3114daf2e4cc349f24873a1175a35d7%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:57,411 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/vocab.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Fvocab.json=&etag=%224ebe4bb3f3114daf2e4cc349f24873a1175a35d7%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:57,914 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/merges.txt "HTTP/1.1 307 Temporary Redirect"
+2026-11-12 13:21:57,961 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/merges.txt?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Fmerges.txt=&etag=%226636bda4a1fd7a63653dffb22683b8162c8de956%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:58,010 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/merges.txt?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Fmerges.txt=&etag=%226636bda4a1fd7a63653dffb22683b8162c8de956%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:58,331 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-12 13:21:58,392 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/tokenizer.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Ftokenizer.json=&etag=%2275801df688e89a96f642b98cbdd97288f5207518%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:58,440 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/tokenizer.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Ftokenizer.json=&etag=%2275801df688e89a96f642b98cbdd97288f5207518%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:58,813 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/added_tokens.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-12 13:21:58,862 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/added_tokens.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Fadded_tokens.json=&etag=%229e26dfeeb6e641a33dae4961196235bdb965b21b%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:58,906 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/added_tokens.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Fadded_tokens.json=&etag=%229e26dfeeb6e641a33dae4961196235bdb965b21b%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:59,359 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-12 13:21:59,471 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/special_tokens_map.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Fspecial_tokens_map.json=&etag=%222ea7ad0e45a9d1d1591782ba7e29a703d0758831%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:59,543 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/special_tokens_map.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2Fspecial_tokens_map.json=&etag=%222ea7ad0e45a9d1d1591782ba7e29a703d0758831%22 "HTTP/1.1 200 OK"
+2026-11-12 13:21:59,895 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-11-12 13:22:00,670 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/stsb-roberta-large/resolve/796387975f5090fecdb2a99a4864fc9e9041ca0c/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-12 13:22:00,928 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/1_Pooling%2Fconfig.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2F1_Pooling%2Fconfig.json=&etag=%22c95142ea6a1227bc1f5c082261148479ebc4677d%22 "HTTP/1.1 200 OK"
+2026-11-12 13:22:01,205 | INFO | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/stsb-roberta-large/796387975f5090fecdb2a99a4864fc9e9041ca0c/1_Pooling%2Fconfig.json?%2Fsentence-transformers%2Fstsb-roberta-large%2Fresolve%2F796387975f5090fecdb2a99a4864fc9e9041ca0c%2F1_Pooling%2Fconfig.json=&etag=%22c95142ea6a1227bc1f5c082261148479ebc4677d%22 "HTTP/1.1 200 OK"
+2026-11-12 13:22:42,645 | INFO | Embedding generation completed in 314.59 seconds.
+2026-11-12 13:22:42,741 | INFO | Evaluated 5/20 queries.
+2026-11-12 13:22:42,811 | INFO | Evaluated 10/20 queries.
+2026-11-12 13:22:42,868 | INFO | Evaluated 15/20 queries.
+2026-11-12 13:22:42,925 | INFO | Evaluated 20/20 queries.
+2026-11-12 13:22:43,541 | INFO | ============================================================
+2026-11-12 13:22:43,541 | INFO | EVALUATION RESULTS
+2026-11-12 13:22:43,541 | INFO | ============================================================
+2026-11-12 13:22:43,541 | INFO | Top-1 | PP: 0.00% | BLEU: 0.0876 | SS official: 0.2412 | SS corrected: 0.2412
+2026-11-12 13:22:43,541 | INFO | Top-3 | PP: 0.00% | BLEU: 0.1286 | SS official: 0.3457 | SS corrected: 0.3457
+2026-11-12 13:22:43,541 | INFO | Top-5 | PP: 0.00% | BLEU: 0.1385 | SS official: 0.3831 | SS corrected: 0.3831
+2026-11-12 13:22:43,541 | INFO | Top-10 | PP: 0.00% | BLEU: 0.1859 | SS official: 0.4281 | SS corrected: 0.4281
+2026-11-12 13:22:43,541 | INFO | Summary: D:\RevCom-Reproduction\results\evaluation\primary\evaluation_summary_20261112T074727Z.csv
+2026-11-12 13:22:43,541 | INFO | Per-query results: D:\RevCom-Reproduction\results\evaluation\primary\evaluation_per_query_20261112T074727Z.csv
+2026-11-12 13:22:43,541 | INFO | JSON report: D:\RevCom-Reproduction\results\evaluation\primary\evaluation_report_20261112T074727Z.json
+2026-11-12 13:22:43,541 | INFO | Evaluation completed in 316.08 seconds.
